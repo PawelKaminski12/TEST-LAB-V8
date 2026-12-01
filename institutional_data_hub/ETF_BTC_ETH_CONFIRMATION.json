@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-11-30T14:20:42.494744+00:00",
+  "generated_at_utc": "2026-12-01T04:58:46.275375+00:00",
   "engine": "V8_ETF_BTC_ETH_CONFIRMATION_v1.0",
   "assets": {
     "BTC": {
       "asset": "BTC",
       "quality": {
-        "score_0_100": 90,
-        "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
+        "score_0_100": 70,
+        "label_pl": "DANE WYMAGAJĄ OSTROŻNOŚCI",
         "reasons_pl": [
-          "OSTATNI ZAMKNIĘTY DZIEŃ MA KILKA DNI"
+          "DANE ZAMKNIĘTE SĄ STARE"
         ]
       },
       "last_closed_date": "2026-11-27",
@@ -17,9 +17,9 @@
       "closed_20d_usdm": -6423.299999999999,
       "closed_30d_usdm": -5763.699999999999,
       "flow_trend_pl": "ODPŁYW PRZYSPIESZA",
-      "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
-      "today_preview_usdm": null,
-      "today_completeness_pct": 0.0,
+      "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
+      "today_preview_usdm": -13.5,
+      "today_completeness_pct": 91.7,
       "price_ret5_pct": 4.492849953362432,
       "price_ret20_pct": 4.016771281300402,
       "price_vs_etf_5d": {
@@ -43,10 +43,10 @@
     "ETH": {
       "asset": "ETH",
       "quality": {
-        "score_0_100": 90,
-        "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
+        "score_0_100": 70,
+        "label_pl": "DANE WYMAGAJĄ OSTROŻNOŚCI",
         "reasons_pl": [
-          "OSTATNI ZAMKNIĘTY DZIEŃ MA KILKA DNI"
+          "DANE ZAMKNIĘTE SĄ STARE"
         ]
       },
       "last_closed_date": "2026-11-27",
@@ -55,9 +55,9 @@
       "closed_20d_usdm": -1512.5,
       "closed_30d_usdm": -2078.6,
       "flow_trend_pl": "ODPŁYW PRZYSPIESZA",
-      "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
-      "today_preview_usdm": null,
-      "today_completeness_pct": 0.0,
+      "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
+      "today_preview_usdm": -7.4,
+      "today_completeness_pct": 81.8,
       "price_ret5_pct": 2.530983786767438,
       "price_ret20_pct": 6.755095200914485,
       "price_vs_etf_5d": {
