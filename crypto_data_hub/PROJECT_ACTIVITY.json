@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T17:17:39.793431+00:00",
+  "generated_at_utc": "2026-12-02T00:11:17.927583+00:00",
   "engine": "PROJECT_ACTIVITY_v0.1",
   "assets": [
     {
@@ -13,11 +13,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 128974613520.84999,
-        "change_7d_pct": -0.20529305198448977,
-        "change_30d_pct": -8.48118451635127,
+        "latest_usd": 128517462913.49,
+        "change_7d_pct": -0.6741569581181994,
+        "change_30d_pct": -8.54525925288363,
         "trend": "FALLING",
-        "rows": 3289
+        "rows": 3290
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -55,11 +55,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 12885247542.269999,
-        "change_7d_pct": -3.892813955622021,
-        "change_30d_pct": -12.242331641974369,
+        "latest_usd": 12833826654.48,
+        "change_7d_pct": -7.6059693997744375,
+        "change_30d_pct": -12.6797943289221,
         "trend": "FALLING",
-        "rows": 1665
+        "rows": 1666
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -104,13 +104,13 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 4271.0,
-        "sum_7d_usd": 1162583.0,
-        "sum_30d_usd": 4600054.0,
-        "change_7d_vs_prev7_pct": -4.505302965586577,
-        "change_30d_vs_prev30_pct": 3.3472663283955706,
+        "latest_daily_usd": 2531.0,
+        "sum_7d_usd": 1159026.0,
+        "sum_30d_usd": 4593548.0,
+        "change_7d_vs_prev7_pct": -4.818193688577699,
+        "change_30d_vs_prev30_pct": 3.138813490555048,
         "trend": "FLAT",
-        "rows": 1085
+        "rows": 1086
       },
       "protocol_revenue": {
         "latest_daily_usd": 0.0,
@@ -119,7 +119,7 @@
         "change_7d_vs_prev7_pct": -2.7075338689046102,
         "change_30d_vs_prev30_pct": 2.0840776189527066,
         "trend": "FLAT",
-        "rows": 823
+        "rows": 824
       },
       "long_project_activity_score_0_10": 8,
       "long_project_activity_label": "STRONG_POSITIVE",
@@ -146,13 +146,13 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 239651.0,
-        "sum_7d_usd": 1801654.0,
-        "sum_30d_usd": 7691242.0,
-        "change_7d_vs_prev7_pct": -5.35031050745024,
-        "change_30d_vs_prev30_pct": 4.841533552597133,
-        "trend": "FLAT",
-        "rows": 599
+        "latest_daily_usd": 340036.0,
+        "sum_7d_usd": 1969255.0,
+        "sum_30d_usd": 7893681.0,
+        "change_7d_vs_prev7_pct": 4.0584956009405815,
+        "change_30d_vs_prev30_pct": 7.95085972371723,
+        "trend": "RISING",
+        "rows": 600
       },
       "protocol_revenue": {
         "latest_daily_usd": 0.0,
@@ -161,12 +161,12 @@
         "change_7d_vs_prev7_pct": null,
         "change_30d_vs_prev30_pct": null,
         "trend": "NO_DATA",
-        "rows": 599
+        "rows": 600
       },
       "long_project_activity_score_0_10": 10,
       "long_project_activity_label": "STRONG_POSITIVE",
-      "tactical_project_activity_score_0_10": 0,
-      "tactical_project_activity_label": "STRONG_NEGATIVE",
+      "tactical_project_activity_score_0_10": 10,
+      "tactical_project_activity_label": "STRONG_POSITIVE",
       "trusted": true,
       "role": "project/liquidity context only; never standalone buy/sell signal"
     }
