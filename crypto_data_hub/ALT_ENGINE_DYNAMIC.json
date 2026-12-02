@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "engine": "ALT_ENGINE_DYNAMIC_v0.1",
   "universe_source": "config/alt_universe.csv",
   "universe_count": 13,
@@ -19,7 +19,7 @@
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
       "context_label": "WEAK_RELATIVE",
-      "vs_btc_20d_pct": -2.378306447792067,
+      "vs_btc_20d_pct": 0.41592757007200554,
       "vs_eth_20d_pct": null,
       "own_trend_0_3": 0,
       "missing_layers": [
@@ -36,10 +36,10 @@
       "global_alt_rotation_score": 1,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
-      "relative_strength_0_4": 1,
-      "context_label": "WEAK_RELATIVE",
-      "vs_btc_20d_pct": 2.7461771672948387,
-      "vs_eth_20d_pct": 5.249328738951187,
+      "relative_strength_0_4": 2,
+      "context_label": "WATCH",
+      "vs_btc_20d_pct": 7.781808036216287,
+      "vs_eth_20d_pct": 7.33537063729679,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
@@ -58,8 +58,8 @@
       "global_confidence": "HIGH",
       "relative_strength_0_4": 3,
       "context_label": "WATCH",
-      "vs_btc_20d_pct": 9.540020076914391,
-      "vs_eth_20d_pct": 12.208686502997978,
+      "vs_btc_20d_pct": 10.747057002527317,
+      "vs_eth_20d_pct": 10.288337400703739,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
@@ -78,8 +78,8 @@
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
       "context_label": "WEAK_RELATIVE",
-      "vs_btc_20d_pct": 2.870384025716244,
-      "vs_eth_20d_pct": 5.376561584338124,
+      "vs_btc_20d_pct": -5.638644343271237,
+      "vs_eth_20d_pct": -6.029493587178436,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
@@ -230,8 +230,8 @@
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
       "context_label": "WEAK_RELATIVE",
-      "vs_btc_20d_pct": 0.5285827472520932,
-      "vs_eth_20d_pct": 2.9777082216767115,
+      "vs_btc_20d_pct": -2.0456622866514507,
+      "vs_eth_20d_pct": -2.451393833917148,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
