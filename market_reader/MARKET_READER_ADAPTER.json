@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T08:06:28.085543+00:00",
+  "generated_at_utc": "2026-12-05T17:19:28.297979+00:00",
   "engine": "MARKET_READER_ADAPTER_v0.1",
   "adapter_status": "WAITING_FOR_SOURCE",
   "source_rows": 0,
@@ -127,10 +127,10 @@
     {
       "symbol": "SPX6900",
       "qa": "PASS",
-      "internal_tactical_score_0_10": 2,
+      "internal_tactical_score_0_10": 1,
       "internal_status": "NO_TRADE",
       "market_reader_points": 0.0,
-      "combined_research_score_0_10": 2.0,
+      "combined_research_score_0_10": 1.0,
       "combined_status": "NO_TRADE",
       "guard": "INTERNAL_HARD_GUARD",
       "market_reader_signals_used": [],
@@ -192,10 +192,10 @@
     {
       "symbol": "AWE",
       "qa": "PASS",
-      "internal_tactical_score_0_10": 2,
+      "internal_tactical_score_0_10": 1,
       "internal_status": "NO_TRADE",
       "market_reader_points": 0.0,
-      "combined_research_score_0_10": 2.0,
+      "combined_research_score_0_10": 1.0,
       "combined_status": "NO_TRADE",
       "guard": "INTERNAL_HARD_GUARD",
       "market_reader_signals_used": [],
