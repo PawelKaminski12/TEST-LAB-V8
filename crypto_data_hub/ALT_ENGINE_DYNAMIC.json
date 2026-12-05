@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "engine": "ALT_ENGINE_DYNAMIC_v0.1",
   "universe_source": "config/alt_universe.csv",
   "universe_count": 13,
@@ -14,12 +14,12 @@
     {
       "symbol": "ETH",
       "role": "CORE_ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
-      "relative_strength_0_4": 0,
-      "context_label": "WEAK_RELATIVE",
-      "vs_btc_20d_pct": 3.0339475805453597,
+      "relative_strength_0_4": 2,
+      "context_label": "WATCH",
+      "vs_btc_20d_pct": 4.694674590045023,
       "vs_eth_20d_pct": null,
       "own_trend_0_3": 0,
       "missing_layers": [
@@ -33,13 +33,13 @@
     {
       "symbol": "SOL",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 1,
       "context_label": "WEAK_RELATIVE",
-      "vs_btc_20d_pct": 1.894011057430789,
-      "vs_eth_20d_pct": -1.1063698420595292,
+      "vs_btc_20d_pct": -1.2367217374810502,
+      "vs_eth_20d_pct": -5.6654231466421345,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
@@ -53,13 +53,13 @@
     {
       "symbol": "LINK",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 3,
       "context_label": "WATCH",
-      "vs_btc_20d_pct": 6.858016661060984,
-      "vs_eth_20d_pct": 3.7114651727055303,
+      "vs_btc_20d_pct": 9.68618845862852,
+      "vs_eth_20d_pct": 4.767686501848223,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
@@ -73,13 +73,13 @@
     {
       "symbol": "ONDO",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 2,
       "context_label": "WATCH",
-      "vs_btc_20d_pct": -7.411654529993983,
-      "vs_eth_20d_pct": -10.138019901036643,
+      "vs_btc_20d_pct": -12.704503656752808,
+      "vs_eth_20d_pct": -16.61897160951894,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
@@ -93,7 +93,7 @@
     {
       "symbol": "RENDER",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
@@ -115,7 +115,7 @@
     {
       "symbol": "FLOKI",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
@@ -137,7 +137,7 @@
     {
       "symbol": "PEPE",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
@@ -159,7 +159,7 @@
     {
       "symbol": "SPX6900",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
@@ -181,7 +181,7 @@
     {
       "symbol": "XRP",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
@@ -203,7 +203,7 @@
     {
       "symbol": "XLM",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
@@ -225,13 +225,13 @@
     {
       "symbol": "HBAR",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 1,
       "context_label": "WEAK_RELATIVE",
-      "vs_btc_20d_pct": -8.46915980441041,
-      "vs_eth_20d_pct": -11.164385772915653,
+      "vs_btc_20d_pct": -6.564753722334005,
+      "vs_eth_20d_pct": -10.754537760843874,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
@@ -245,7 +245,7 @@
     {
       "symbol": "AVAX",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
@@ -267,7 +267,7 @@
     {
       "symbol": "AWE",
       "role": "ALT",
-      "global_alt_rotation_score": 1,
+      "global_alt_rotation_score": 2,
       "global_alt_rotation_status": "OFF",
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
