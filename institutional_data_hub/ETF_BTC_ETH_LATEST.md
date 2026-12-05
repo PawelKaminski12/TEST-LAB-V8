@@ -1,27 +1,27 @@
 # V8 — ETF BTC / ETH
 
-Czas odczytu: 2026-12-05T01:49:52.837729+00:00
+Czas odczytu: 2026-12-05T10:46:01.448342+00:00
 
 ## WSPÓLNY OBRAZ: SZEROKIE ZAINTERESOWANIE INSTYTUCJONALNE SŁABNIE
 Ocena zainteresowania instytucjonalnego: **3.5/10**
 
 ## BTC
-- Ostatni zakończony dzień: **2026-12-03** — -715.6 mln USD.
-- 5 zakończonych dni: -1 652.3 mln USD.
-- 20 zakończonych dni: -6 603.8 mln USD.
-- 30 zakończonych dni: -8 019.3 mln USD.
+- Ostatni zakończony dzień: **2026-12-04** — -535.7 mln USD.
+- 5 zakończonych dni: -1 799.0 mln USD.
+- 20 zakończonych dni: -6 709.3 mln USD.
+- 30 zakończonych dni: -7 919.4 mln USD.
 - Trend: **ODPŁYW KAPITAŁU, ALE PRESJA SŁABNIE**.
-- Dzisiaj: **DZISIAJ — DANE WSTĘPNE** — podgląd -7.3 mln USD; kompletność funduszy 66.7%.
-- Dzisiejszy wiersz jest tylko podglądem. Do oceny trendu używamy wyłącznie zakończonych dni.
+- Dzisiaj: **DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE** — podgląd brak danych mln USD; kompletność funduszy 0.0%.
+- Nie traktujemy braku dzisiejszego wiersza jako odpływu ani napływu.
 
 ## ETH
-- Ostatni zakończony dzień: **2026-12-03** — -155.3 mln USD.
-- 5 zakończonych dni: -364.1 mln USD.
-- 20 zakończonych dni: -1 479.5 mln USD.
-- 30 zakończonych dni: -2 189.1 mln USD.
+- Ostatni zakończony dzień: **2026-12-04** — -70.0 mln USD.
+- 5 zakończonych dni: -364.7 mln USD.
+- 20 zakończonych dni: -1 449.6 mln USD.
+- 30 zakończonych dni: -2 148.5 mln USD.
 - Trend: **ODPŁYW KAPITAŁU, ALE PRESJA SŁABNIE**.
-- Dzisiaj: **DZISIAJ — DANE WSTĘPNE** — podgląd 0.0 mln USD; kompletność funduszy 63.6%.
-- Dzisiejszy wiersz jest tylko podglądem. Do oceny trendu używamy wyłącznie zakończonych dni.
+- Dzisiaj: **DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE** — podgląd brak danych mln USD; kompletność funduszy 0.0%.
+- Nie traktujemy braku dzisiejszego wiersza jako odpływu ani napływu.
 
 Dzisiejszy odczyt nie jest traktowany jako wynik końcowy. Do oceny trendu wchodzą wyłącznie zakończone dni ETF.
 Warstwa jest badawcza i nie wykonuje transakcji.
