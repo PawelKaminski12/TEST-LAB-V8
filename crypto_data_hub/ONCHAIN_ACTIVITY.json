@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T14:27:51.512008+00:00",
+  "generated_at_utc": "2026-12-07T17:05:32.515875+00:00",
   "engine": "ONCHAIN_ACTIVITY_v0.6",
   "assets": [
     {
@@ -38,27 +38,27 @@
         }
       },
       "chain_tvl": {
-        "latest_usd": 32134244465.0,
-        "change_7d_pct": -10.814885903758476,
-        "change_30d_pct": -25.303168699295675,
+        "latest_usd": 32450972371.0,
+        "change_7d_pct": -10.502145280365948,
+        "change_30d_pct": -24.552647541583294,
         "trend": "STRONG_FALLING"
       },
       "dex_volume": {
-        "latest_daily_usd": 2366033253.9600005,
-        "change_7d_vs_prev7_pct": 130.64569023424784,
-        "change_30d_vs_prev30_pct": 12.684322389648806,
+        "latest_daily_usd": 1871117367.7200003,
+        "change_7d_vs_prev7_pct": 136.6535723227454,
+        "change_30d_vs_prev30_pct": 15.168639241971427,
         "trend": "STRONG_RISING"
       },
       "stablecoin_liquidity": {
-        "latest_usd": 127283127559.75,
-        "change_7d_pct": -0.7787881369513805,
-        "change_30d_pct": -6.216961102407148,
+        "latest_usd": 127880245561.81,
+        "change_7d_pct": -0.20552775384435895,
+        "change_30d_pct": -5.001028232849936,
         "trend": "FALLING"
       },
       "chain_fees": {
-        "latest_daily_usd": 15343724.129999999,
-        "change_7d_vs_prev7_pct": 120.41650312635083,
-        "change_30d_vs_prev30_pct": 0.9815384279393546,
+        "latest_daily_usd": 12663079.749999996,
+        "change_7d_vs_prev7_pct": 129.66151978820452,
+        "change_30d_vs_prev30_pct": 3.3437662460689133,
         "trend": "STRONG_RISING"
       },
       "protocol_tvl": {
@@ -76,7 +76,7 @@
         "change_30d_vs_prev30_pct": null,
         "trend": "NO_DATA"
       },
-      "long_onchain_score_0_10": 4,
+      "long_onchain_score_0_10": 5,
       "long_onchain_label": "NEUTRAL",
       "tactical_onchain_score_0_10": 6,
       "tactical_onchain_label": "POSITIVE",
@@ -118,27 +118,27 @@
         }
       },
       "chain_tvl": {
-        "latest_usd": 4105276420.0,
-        "change_7d_pct": -9.674829966802745,
-        "change_30d_pct": -21.956732660260602,
+        "latest_usd": 4149745067.0,
+        "change_7d_pct": -9.553885587599186,
+        "change_30d_pct": -20.590798384393683,
         "trend": "STRONG_FALLING"
       },
       "dex_volume": {
-        "latest_daily_usd": 1914424556.44,
-        "change_7d_vs_prev7_pct": 51.12033410341592,
-        "change_30d_vs_prev30_pct": -22.79490595791811,
+        "latest_daily_usd": 1264909720.41,
+        "change_7d_vs_prev7_pct": 53.065177015563194,
+        "change_30d_vs_prev30_pct": -20.93403163376989,
         "trend": "STRONG_RISING"
       },
       "stablecoin_liquidity": {
-        "latest_usd": 12237248367.14,
-        "change_7d_pct": -6.753031020439049,
-        "change_30d_pct": -14.913279352850871,
-        "trend": "STRONG_FALLING"
+        "latest_usd": 12356435998.35,
+        "change_7d_pct": -3.470895709737243,
+        "change_30d_pct": -14.379089751833508,
+        "trend": "FALLING"
       },
       "chain_fees": {
-        "latest_daily_usd": 6810288.469999998,
-        "change_7d_vs_prev7_pct": 16.42391020234062,
-        "change_30d_vs_prev30_pct": -33.965029468267595,
+        "latest_daily_usd": 5733503.94,
+        "change_7d_vs_prev7_pct": 15.498810153219322,
+        "change_30d_vs_prev30_pct": -33.321488373952626,
         "trend": "FALLING"
       },
       "protocol_tvl": {
@@ -309,11 +309,11 @@
         "quality": "NO_DATA"
       },
       "protocol_fees": {
-        "fees_24h_usd": 246037.0,
-        "fees_7d_usd": 2241338.0,
-        "fees_30d_usd": 8164512.0,
-        "change_7d_vs_prev7_pct": 18.452282767768647,
-        "change_30d_vs_prev30_pct": 8.062335326548919,
+        "fees_24h_usd": 246729.0,
+        "fees_7d_usd": 2249681.0,
+        "fees_30d_usd": 8158837.0,
+        "change_7d_vs_prev7_pct": 14.043561949785222,
+        "change_30d_vs_prev30_pct": 9.026078768121938,
         "trend": "STRONG_RISING"
       },
       "long_onchain_score_0_10": null,
