@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-08T08:33:47.406276+00:00",
+  "generated_at_utc": "2026-12-08T20:50:22.715182+00:00",
   "engine": "V8_ETF_PRICE_DIVERGENCE_v1.0",
   "assets": {
     "BTC": {
       "price_change_5d_pct": 4.492849953362432,
-      "etf_closed_5d_usdm": -1799.0000000000002,
-      "etf_acceleration_5d_usdm": 513.3,
-      "etf_last_closed_date": "2026-12-04",
-      "etf_last_closed_flow_usdm": -535.7,
+      "etf_closed_5d_usdm": -1161.5,
+      "etf_acceleration_5d_usdm": 905.0999999999999,
+      "etf_last_closed_date": "2026-12-07",
+      "etf_last_closed_flow_usdm": 214.0,
       "streak_direction_pl": null,
       "streak_days": null,
       "status_pl": "ROZBIEŻNOŚĆ — CENA ROŚNIE, ETF ODPŁYWA",
@@ -19,10 +19,10 @@
     },
     "ETH": {
       "price_change_5d_pct": 2.530983786767438,
-      "etf_closed_5d_usdm": -364.7,
-      "etf_acceleration_5d_usdm": 19.499999999999943,
-      "etf_last_closed_date": "2026-12-04",
-      "etf_last_closed_flow_usdm": -70.0,
+      "etf_closed_5d_usdm": -267.6,
+      "etf_acceleration_5d_usdm": 149.99999999999994,
+      "etf_last_closed_date": "2026-12-07",
+      "etf_last_closed_flow_usdm": -33.6,
       "streak_direction_pl": null,
       "streak_days": null,
       "status_pl": "ROZBIEŻNOŚĆ — CENA ROŚNIE, ETF ODPŁYWA",
