@@ -1,39 +1,38 @@
 {
-  "generated_at_utc": "2026-12-09T02:05:28.052449+00:00",
+  "generated_at_utc": "2026-12-09T15:25:26.762548+00:00",
   "engine": "V8_ETF_BTC_ETH_CONFIRMATION_v1.0",
   "assets": {
     "BTC": {
       "asset": "BTC",
       "quality": {
-        "score_0_100": 87,
-        "label_pl": "DANE DOBRE, ALE DZISIEJSZY ODCZYT JESZCZE NIEPEŁNY",
+        "score_0_100": 95,
+        "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
         "reasons_pl": [
-          "OSTATNI ZAMKNIĘTY DZIEŃ MA KILKA DNI",
-          "DZISIAJ DANE SĄ CZĘŚCIOWE"
+          "DZISIAJ FUNDUSZE NIE OPUBLIKOWAŁY JESZCZE DANYCH"
         ]
       },
-      "last_closed_date": "2026-12-07",
-      "last_closed_flow_usdm": 214.0,
-      "closed_5d_usdm": -1161.5,
-      "closed_20d_usdm": -6083.400000000001,
-      "closed_30d_usdm": -7567.5,
+      "last_closed_date": "2026-12-08",
+      "last_closed_flow_usdm": 418.2,
+      "closed_5d_usdm": -428.90000000000015,
+      "closed_20d_usdm": -5464.200000000001,
+      "closed_30d_usdm": -7259.599999999999,
       "flow_trend_pl": "ODPŁYW KAPITAŁU, ALE PRESJA SŁABNIE",
       "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
-      "today_preview_usdm": -14.1,
-      "today_completeness_pct": 41.7,
+      "today_preview_usdm": 0.0,
+      "today_completeness_pct": 0.0,
       "price_ret5_pct": 4.492849953362432,
       "price_ret20_pct": 4.016771281300402,
       "price_vs_etf_5d": {
         "horizon": "5D",
         "price_change_pct": 4.492849953362432,
-        "etf_flow_usdm": -1161.5,
+        "etf_flow_usdm": -428.90000000000015,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
       "price_vs_etf_20d": {
         "horizon": "20D",
         "price_change_pct": 4.016771281300402,
-        "etf_flow_usdm": -6083.400000000001,
+        "etf_flow_usdm": -5464.200000000001,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
@@ -44,35 +43,34 @@
     "ETH": {
       "asset": "ETH",
       "quality": {
-        "score_0_100": 87,
-        "label_pl": "DANE DOBRE, ALE DZISIEJSZY ODCZYT JESZCZE NIEPEŁNY",
+        "score_0_100": 95,
+        "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
         "reasons_pl": [
-          "OSTATNI ZAMKNIĘTY DZIEŃ MA KILKA DNI",
-          "DZISIAJ DANE SĄ CZĘŚCIOWE"
+          "DZISIAJ FUNDUSZE NIE OPUBLIKOWAŁY JESZCZE DANYCH"
         ]
       },
-      "last_closed_date": "2026-12-07",
-      "last_closed_flow_usdm": -33.6,
-      "closed_5d_usdm": -267.6,
-      "closed_20d_usdm": -1389.8999999999999,
-      "closed_30d_usdm": -2186.5,
+      "last_closed_date": "2026-12-08",
+      "last_closed_flow_usdm": -10.3,
+      "closed_5d_usdm": -277.40000000000003,
+      "closed_20d_usdm": -1215.6,
+      "closed_30d_usdm": -2108.2000000000003,
       "flow_trend_pl": "ODPŁYW KAPITAŁU, ALE PRESJA SŁABNIE",
       "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
-      "today_preview_usdm": -20.0,
-      "today_completeness_pct": 45.5,
+      "today_preview_usdm": 0.0,
+      "today_completeness_pct": 0.0,
       "price_ret5_pct": 2.530983786767438,
       "price_ret20_pct": 6.755095200914485,
       "price_vs_etf_5d": {
         "horizon": "5D",
         "price_change_pct": 2.530983786767438,
-        "etf_flow_usdm": -267.6,
+        "etf_flow_usdm": -277.40000000000003,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
       "price_vs_etf_20d": {
         "horizon": "20D",
         "price_change_pct": 6.755095200914485,
-        "etf_flow_usdm": -1389.8999999999999,
+        "etf_flow_usdm": -1215.6,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
@@ -84,10 +82,10 @@
   "global_institutional_interest": {
     "score_0_10": 3.5,
     "label_pl": "SZEROKIE ZAINTERESOWANIE INSTYTUCJONALNE SŁABNIE",
-    "btc_closed_5d_usdm": -1161.5,
-    "eth_closed_5d_usdm": -267.6,
-    "btc_acceleration_5d_usdm": 905.0999999999999,
-    "eth_acceleration_5d_usdm": 149.99999999999994,
+    "btc_closed_5d_usdm": -428.90000000000015,
+    "eth_closed_5d_usdm": -277.40000000000003,
+    "btc_acceleration_5d_usdm": 1382.4,
+    "eth_acceleration_5d_usdm": 55.799999999999955,
     "role": "kontekst instytucjonalny, nie samodzielny sygnał kupna lub sprzedaży"
   },
   "rules": {
