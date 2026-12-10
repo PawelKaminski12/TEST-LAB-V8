@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T19:16:52.405126+00:00",
+  "generated_at_utc": "2026-12-10T21:12:45.547151+00:00",
   "engine": "PROJECT_ACTIVITY_v0.1",
   "assets": [
     {
@@ -13,11 +13,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 129635603995.56999,
-        "change_7d_pct": 0.3588715152352595,
-        "change_30d_pct": -4.223655120387903,
+        "latest_usd": 129836912739.6,
+        "change_7d_pct": 0.7230005993243083,
+        "change_30d_pct": -3.6850294777749038,
         "trend": "FLAT",
-        "rows": 3298
+        "rows": 3299
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -55,11 +55,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 13505003113.27,
-        "change_7d_pct": 5.084584726065433,
-        "change_30d_pct": -7.022239698681987,
+        "latest_usd": 13715242385.41,
+        "change_7d_pct": 7.155126009787782,
+        "change_30d_pct": -4.3834676143116535,
         "trend": "FLAT",
-        "rows": 1674
+        "rows": 1675
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -104,22 +104,22 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 3220.0,
-        "sum_7d_usd": 1139676.0,
-        "sum_30d_usd": 4609694.0,
-        "change_7d_vs_prev7_pct": -1.7035138909133551,
-        "change_30d_vs_prev30_pct": 3.2803894713328674,
-        "trend": "FLAT",
-        "rows": 1094
+        "latest_daily_usd": 1127028.0,
+        "sum_7d_usd": 1147831.0,
+        "sum_30d_usd": 5733286.0,
+        "change_7d_vs_prev7_pct": 0.47399546224842215,
+        "change_30d_vs_prev30_pct": 28.593502191453226,
+        "trend": "RISING",
+        "rows": 1095
       },
       "protocol_revenue": {
-        "latest_daily_usd": 0.0,
-        "sum_7d_usd": 1144712.0,
-        "sum_30d_usd": 4500063.0,
-        "change_7d_vs_prev7_pct": 1.2104097002533898,
-        "change_30d_vs_prev30_pct": 5.166132118595823,
+        "latest_daily_usd": 1112590.0,
+        "sum_7d_usd": 1112590.0,
+        "sum_30d_usd": 5612653.0,
+        "change_7d_vs_prev7_pct": -2.806120666158829,
+        "change_30d_vs_prev30_pct": 31.167276310094593,
         "trend": "RISING",
-        "rows": 832
+        "rows": 833
       },
       "long_project_activity_score_0_10": 10,
       "long_project_activity_label": "STRONG_POSITIVE",
@@ -146,22 +146,22 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 273789.0,
-        "sum_7d_usd": 1947172.0,
-        "sum_30d_usd": 8313666.0,
-        "change_7d_vs_prev7_pct": -12.30621926822919,
-        "change_30d_vs_prev30_pct": 6.884491458025255,
-        "trend": "FLAT",
-        "rows": 608
+        "latest_daily_usd": 274307.0,
+        "sum_7d_usd": 1946234.0,
+        "sum_30d_usd": 8346546.0,
+        "change_7d_vs_prev7_pct": -13.894805021284807,
+        "change_30d_vs_prev30_pct": 7.006053407989077,
+        "trend": "FALLING",
+        "rows": 609
       },
       "protocol_revenue": {
         "latest_daily_usd": 0.0,
-        "sum_7d_usd": 9306.0,
-        "sum_30d_usd": 9306.0,
+        "sum_7d_usd": 13601.0,
+        "sum_30d_usd": 13601.0,
         "change_7d_vs_prev7_pct": null,
         "change_30d_vs_prev30_pct": null,
         "trend": "NO_DATA",
-        "rows": 608
+        "rows": 609
       },
       "long_project_activity_score_0_10": 10,
       "long_project_activity_label": "STRONG_POSITIVE",
