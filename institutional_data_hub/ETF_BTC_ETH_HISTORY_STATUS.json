@@ -1,43 +1,43 @@
 {
-  "generated_at_utc": "2026-12-10T23:26:45.963742+00:00",
+  "generated_at_utc": "2026-12-11T12:17:37.616292+00:00",
   "engine": "V8_ETF_HISTORY_v1.0",
   "BTC": {
-    "last_date": "2026-12-09",
-    "last_flow_usdm": 177.1,
-    "previous_flow_usdm": 418.2,
-    "change_vs_previous_usdm": -241.1,
-    "sum_5d_usdm": -442.0000000000001,
-    "previous_5d_usdm": -1389.7,
-    "acceleration_5d_usdm": 947.6999999999999,
-    "sum_20d_usdm": -5192.099999999999,
-    "sum_30d_usdm": -7258.5,
+    "last_date": "2026-12-10",
+    "last_flow_usdm": -40.8,
+    "previous_flow_usdm": 177.1,
+    "change_vs_previous_usdm": -217.89999999999998,
+    "sum_5d_usdm": 232.7999999999999,
+    "previous_5d_usdm": -1652.3000000000002,
+    "acceleration_5d_usdm": 1885.1000000000001,
+    "sum_20d_usdm": -4933.1,
+    "sum_30d_usdm": -7436.6,
     "positive_days_20": 5,
     "negative_days_20": 15,
     "streak": {
-      "direction": "NAPŁYW",
-      "days": 3
-    }
-  },
-  "ETH": {
-    "last_date": "2026-12-09",
-    "last_flow_usdm": 6.1,
-    "previous_flow_usdm": -10.3,
-    "change_vs_previous_usdm": 16.4,
-    "sum_5d_usdm": -263.1,
-    "previous_5d_usdm": -277.3,
-    "acceleration_5d_usdm": 14.199999999999989,
-    "sum_20d_usdm": -1208.1999999999998,
-    "sum_30d_usdm": -2041.8999999999999,
-    "positive_days_20": 2,
-    "negative_days_20": 18,
-    "streak": {
-      "direction": "NAPŁYW",
+      "direction": "ODPŁYW",
       "days": 1
     }
   },
+  "ETH": {
+    "last_date": "2026-12-10",
+    "last_flow_usdm": 19.1,
+    "previous_flow_usdm": 6.1,
+    "change_vs_previous_usdm": 13.000000000000002,
+    "sum_5d_usdm": -88.69999999999999,
+    "previous_5d_usdm": -364.1,
+    "acceleration_5d_usdm": 275.40000000000003,
+    "sum_20d_usdm": -1044.3,
+    "sum_30d_usdm": -2001.3999999999999,
+    "positive_days_20": 3,
+    "negative_days_20": 17,
+    "streak": {
+      "direction": "NAPŁYW",
+      "days": 2
+    }
+  },
   "global_institutional_interest": {
-    "score_0_10": 3.5,
-    "label_pl": "SZEROKIE ZAINTERESOWANIE INSTYTUCJONALNE SŁABNIE"
+    "score_0_10": 6.5,
+    "label_pl": "PRZEPŁYWY BTC I ETH SĄ ROZBIEŻNE"
   },
   "rules": {
     "closed_days_only": true,
