@@ -1,13 +1,15 @@
 {
-  "generated_at_utc": "2026-12-11T12:17:33.957362+00:00",
+  "generated_at_utc": "2026-12-12T06:06:23.157357+00:00",
   "engine": "V8_ETF_BTC_ETH_CONFIRMATION_v1.0",
   "assets": {
     "BTC": {
       "asset": "BTC",
       "quality": {
-        "score_0_100": 100,
+        "score_0_100": 90,
         "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
-        "reasons_pl": []
+        "reasons_pl": [
+          "OSTATNI ZAMKNIĘTY DZIEŃ MA KILKA DNI"
+        ]
       },
       "last_closed_date": "2026-12-10",
       "last_closed_flow_usdm": -40.8,
@@ -15,9 +17,9 @@
       "closed_20d_usdm": -4933.1,
       "closed_30d_usdm": -7436.6,
       "flow_trend_pl": "NAPŁYW PRZYSPIESZA",
-      "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
-      "today_preview_usdm": null,
-      "today_completeness_pct": 0.0,
+      "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
+      "today_preview_usdm": -121.4,
+      "today_completeness_pct": 83.3,
       "price_ret5_pct": 4.492849953362432,
       "price_ret20_pct": 4.016771281300402,
       "price_vs_etf_5d": {
@@ -41,9 +43,11 @@
     "ETH": {
       "asset": "ETH",
       "quality": {
-        "score_0_100": 100,
+        "score_0_100": 90,
         "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
-        "reasons_pl": []
+        "reasons_pl": [
+          "OSTATNI ZAMKNIĘTY DZIEŃ MA KILKA DNI"
+        ]
       },
       "last_closed_date": "2026-12-10",
       "last_closed_flow_usdm": 19.1,
@@ -51,9 +55,9 @@
       "closed_20d_usdm": -1044.3,
       "closed_30d_usdm": -2001.3999999999999,
       "flow_trend_pl": "ODPŁYW KAPITAŁU, ALE PRESJA SŁABNIE",
-      "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
-      "today_preview_usdm": null,
-      "today_completeness_pct": 0.0,
+      "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
+      "today_preview_usdm": -45.9,
+      "today_completeness_pct": 81.8,
       "price_ret5_pct": 2.530983786767438,
       "price_ret20_pct": 6.755095200914485,
       "price_vs_etf_5d": {
