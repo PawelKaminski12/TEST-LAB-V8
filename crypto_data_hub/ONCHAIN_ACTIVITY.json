@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T20:47:42.828380+00:00",
+  "generated_at_utc": "2026-12-13T19:58:37.093212+00:00",
   "engine": "ONCHAIN_ACTIVITY_v0.6",
   "assets": [
     {
@@ -38,27 +38,27 @@
         }
       },
       "chain_tvl": {
-        "latest_usd": 32147918811.0,
-        "change_7d_pct": 1.6088461039570179,
-        "change_30d_pct": -21.329150751912717,
+        "latest_usd": 32252308280.0,
+        "change_7d_pct": 5.287558606633702,
+        "change_30d_pct": -19.66098651115653,
         "trend": "FALLING"
       },
       "dex_volume": {
-        "latest_daily_usd": 828088996.2099999,
-        "change_7d_vs_prev7_pct": -41.282238104448496,
-        "change_30d_vs_prev30_pct": 4.043521766988589,
+        "latest_daily_usd": 671735985.4399999,
+        "change_7d_vs_prev7_pct": -48.423555502957015,
+        "change_30d_vs_prev30_pct": -1.5194567714377882,
         "trend": "STRONG_FALLING"
       },
       "stablecoin_liquidity": {
-        "latest_usd": 129611435348.99,
-        "change_7d_pct": 1.199195360741312,
-        "change_30d_pct": -2.1956692527924093,
+        "latest_usd": 129808108139.11,
+        "change_7d_pct": 1.9449857420152483,
+        "change_30d_pct": -1.4256776994238107,
         "trend": "FLAT"
       },
       "chain_fees": {
-        "latest_daily_usd": 6344404.0200000005,
-        "change_7d_vs_prev7_pct": -53.77999010402703,
-        "change_30d_vs_prev30_pct": -2.0583207000604675,
+        "latest_daily_usd": 6038286.649999997,
+        "change_7d_vs_prev7_pct": -59.64764996987733,
+        "change_30d_vs_prev30_pct": -4.159882674756233,
         "trend": "STRONG_FALLING"
       },
       "protocol_tvl": {
@@ -78,8 +78,8 @@
       },
       "long_onchain_score_0_10": 2,
       "long_onchain_label": "NEGATIVE",
-      "tactical_onchain_score_0_10": 2,
-      "tactical_onchain_label": "NEGATIVE",
+      "tactical_onchain_score_0_10": 4,
+      "tactical_onchain_label": "NEUTRAL",
       "role": "context only; never standalone trade signal"
     },
     {
@@ -118,27 +118,27 @@
         }
       },
       "chain_tvl": {
-        "latest_usd": 4015224357.0,
-        "change_7d_pct": 0.32509328219409994,
-        "change_30d_pct": -21.08710244660089,
+        "latest_usd": 4016847176.0,
+        "change_7d_pct": -0.46018930902071986,
+        "change_30d_pct": -20.450215928260953,
         "trend": "STRONG_FALLING"
       },
       "dex_volume": {
-        "latest_daily_usd": 1018752243.0300001,
-        "change_7d_vs_prev7_pct": -30.24830029521064,
-        "change_30d_vs_prev30_pct": -19.823349493526933,
+        "latest_daily_usd": 670009548.4,
+        "change_7d_vs_prev7_pct": -38.85796418729478,
+        "change_30d_vs_prev30_pct": -21.319729752635354,
         "trend": "STRONG_FALLING"
       },
       "stablecoin_liquidity": {
-        "latest_usd": 13204884147.65,
-        "change_7d_pct": 7.096798775979241,
-        "change_30d_pct": -6.670610882180372,
+        "latest_usd": 13250442187.27,
+        "change_7d_pct": 8.270888109251096,
+        "change_30d_pct": -7.307361575300386,
         "trend": "FLAT"
       },
       "chain_fees": {
-        "latest_daily_usd": 9005476.609999998,
-        "change_7d_vs_prev7_pct": -10.690838401074654,
-        "change_30d_vs_prev30_pct": -31.07624700702424,
+        "latest_daily_usd": 4804045.89,
+        "change_7d_vs_prev7_pct": -20.156123490852973,
+        "change_30d_vs_prev30_pct": -33.07335926382162,
         "trend": "STRONG_FALLING"
       },
       "protocol_tvl": {
@@ -309,11 +309,11 @@
         "quality": "NO_DATA"
       },
       "protocol_fees": {
-        "fees_24h_usd": 528702.0,
-        "fees_7d_usd": 2204601.0,
-        "fees_30d_usd": 8640362.0,
-        "change_7d_vs_prev7_pct": -0.1569170591451119,
-        "change_30d_vs_prev30_pct": 9.437267819184347,
+        "fees_24h_usd": 244950.0,
+        "fees_7d_usd": 2202266.0,
+        "fees_30d_usd": 8645374.0,
+        "change_7d_vs_prev7_pct": -2.1967558956136446,
+        "change_30d_vs_prev30_pct": 9.228449952075014,
         "trend": "RISING"
       },
       "long_onchain_score_0_10": null,
