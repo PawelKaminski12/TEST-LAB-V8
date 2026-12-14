@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T20:13:21.682963+00:00",
+  "generated_at_utc": "2026-12-14T23:10:02.356829+00:00",
   "engine": "PROJECT_ACTIVITY_v0.1",
   "assets": [
     {
@@ -13,11 +13,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 130595727590.24,
-        "change_7d_pct": 1.919742598426999,
-        "change_30d_pct": -1.471299384614344,
+        "latest_usd": 130547521809.43001,
+        "change_7d_pct": 1.4569584700027338,
+        "change_30d_pct": -1.2089958264836498,
         "trend": "FLAT",
-        "rows": 3302
+        "rows": 3303
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -55,11 +55,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 13347840147.04,
-        "change_7d_pct": 8.199252038373416,
-        "change_30d_pct": -7.150782512846076,
+        "latest_usd": 13359628497.14,
+        "change_7d_pct": 7.251613150803271,
+        "change_30d_pct": -6.095292247876349,
         "trend": "FLAT",
-        "rows": 1678
+        "rows": 1679
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -104,25 +104,25 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 5042.0,
-        "sum_7d_usd": 1147764.0,
-        "sum_30d_usd": 4675241.0,
-        "change_7d_vs_prev7_pct": 0.7125032027545553,
-        "change_30d_vs_prev30_pct": -15.22983045389502,
-        "trend": "FALLING",
-        "rows": 1098
+        "latest_daily_usd": 2186.0,
+        "sum_7d_usd": 1147346.0,
+        "sum_30d_usd": 4672584.0,
+        "change_7d_vs_prev7_pct": 0.6661969742566942,
+        "change_30d_vs_prev30_pct": 5.225248921643555,
+        "trend": "FLAT",
+        "rows": 1099
       },
       "protocol_revenue": {
         "latest_daily_usd": 0.0,
         "sum_7d_usd": 1112590.0,
         "sum_30d_usd": 4550821.0,
         "change_7d_vs_prev7_pct": -2.806120666158829,
-        "change_30d_vs_prev30_pct": -14.791972642485185,
-        "trend": "FALLING",
-        "rows": 836
+        "change_30d_vs_prev30_pct": 7.52994404962215,
+        "trend": "FLAT",
+        "rows": 837
       },
-      "long_project_activity_score_0_10": 0,
-      "long_project_activity_label": "STRONG_NEGATIVE",
+      "long_project_activity_score_0_10": 10,
+      "long_project_activity_label": "STRONG_POSITIVE",
       "tactical_project_activity_score_0_10": 5,
       "tactical_project_activity_label": "NEUTRAL",
       "trusted": true,
@@ -146,27 +146,27 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 244724.0,
-        "sum_7d_usd": 2200261.0,
-        "sum_30d_usd": 8648251.0,
-        "change_7d_vs_prev7_pct": -2.1967558956136446,
-        "change_30d_vs_prev30_pct": 9.228449952075014,
-        "trend": "RISING",
-        "rows": 612
+        "latest_daily_usd": 245281.0,
+        "sum_7d_usd": 2100485.0,
+        "sum_30d_usd": 8680132.0,
+        "change_7d_vs_prev7_pct": -7.104304853961885,
+        "change_30d_vs_prev30_pct": 10.214857295515811,
+        "trend": "FLAT",
+        "rows": 613
       },
       "protocol_revenue": {
         "latest_daily_usd": 0.0,
-        "sum_7d_usd": 20297.0,
-        "sum_30d_usd": 22294.0,
-        "change_7d_vs_prev7_pct": 916.3745618427643,
+        "sum_7d_usd": 15071.0,
+        "sum_30d_usd": 22397.0,
+        "change_7d_vs_prev7_pct": 105.71935571935573,
         "change_30d_vs_prev30_pct": null,
         "trend": "STRONG_RISING",
-        "rows": 612
+        "rows": 613
       },
       "long_project_activity_score_0_10": 10,
       "long_project_activity_label": "STRONG_POSITIVE",
-      "tactical_project_activity_score_0_10": 8,
-      "tactical_project_activity_label": "STRONG_POSITIVE",
+      "tactical_project_activity_score_0_10": 5,
+      "tactical_project_activity_label": "NEUTRAL",
       "trusted": true,
       "role": "project/liquidity context only; never standalone buy/sell signal"
     }
