@@ -1,43 +1,43 @@
 {
-  "generated_at_utc": "2026-12-15T14:22:51.474635+00:00",
+  "generated_at_utc": "2026-12-16T07:08:50.065291+00:00",
   "engine": "V8_ETF_HISTORY_v1.0",
   "BTC": {
-    "last_date": "2026-12-14",
-    "last_flow_usdm": -289.0,
-    "previous_flow_usdm": -197.2,
-    "change_vs_previous_usdm": -91.80000000000001,
-    "sum_5d_usdm": 68.30000000000001,
-    "previous_5d_usdm": -1161.5,
-    "acceleration_5d_usdm": 1229.8,
-    "sum_20d_usdm": -4949.799999999999,
-    "sum_30d_usdm": -7296.799999999999,
-    "positive_days_20": 5,
-    "negative_days_20": 15,
+    "last_date": "2026-12-15",
+    "last_flow_usdm": -250.8,
+    "previous_flow_usdm": -289.0,
+    "change_vs_previous_usdm": 38.19999999999999,
+    "sum_5d_usdm": -600.7,
+    "previous_5d_usdm": -428.90000000000015,
+    "acceleration_5d_usdm": -171.7999999999999,
+    "sum_20d_usdm": -5208.5,
+    "sum_30d_usdm": -7149.0,
+    "positive_days_20": 4,
+    "negative_days_20": 16,
     "streak": {
       "direction": "ODPŁYW",
-      "days": 3
+      "days": 4
     }
   },
   "ETH": {
-    "last_date": "2026-12-14",
-    "last_flow_usdm": -46.5,
-    "previous_flow_usdm": -3.0,
-    "change_vs_previous_usdm": -43.5,
-    "sum_5d_usdm": -34.6,
-    "previous_5d_usdm": -267.6,
-    "acceleration_5d_usdm": 233.00000000000003,
-    "sum_20d_usdm": -1025.6,
-    "sum_30d_usdm": -1789.7,
-    "positive_days_20": 2,
-    "negative_days_20": 18,
+    "last_date": "2026-12-15",
+    "last_flow_usdm": 14.0,
+    "previous_flow_usdm": -46.5,
+    "change_vs_previous_usdm": 60.5,
+    "sum_5d_usdm": -10.299999999999997,
+    "previous_5d_usdm": -277.40000000000003,
+    "acceleration_5d_usdm": 267.1,
+    "sum_20d_usdm": -1003.1999999999999,
+    "sum_30d_usdm": -1636.0,
+    "positive_days_20": 3,
+    "negative_days_20": 17,
     "streak": {
-      "direction": "ODPŁYW",
-      "days": 2
+      "direction": "NAPŁYW",
+      "days": 1
     }
   },
   "global_institutional_interest": {
-    "score_0_10": 6.5,
-    "label_pl": "PRZEPŁYWY BTC I ETH SĄ ROZBIEŻNE"
+    "score_0_10": 2.0,
+    "label_pl": "SZEROKIE ZAINTERESOWANIE INSTYTUCJONALNE SŁABNIE"
   },
   "rules": {
     "closed_days_only": true,
