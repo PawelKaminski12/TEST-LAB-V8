@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T01:16:16.015833+00:00",
+  "generated_at_utc": "2026-12-16T16:00:30.438987+00:00",
   "engine": "ONCHAIN_ACTIVITY_v0.6",
   "assets": [
     {
@@ -38,27 +38,27 @@
         }
       },
       "chain_tvl": {
-        "latest_usd": 30587741860.0,
-        "change_7d_pct": -4.632294515976254,
-        "change_30d_pct": -18.552286964021782,
+        "latest_usd": 30208365529.0,
+        "change_7d_pct": -5.815129468880409,
+        "change_30d_pct": -19.562473812117865,
         "trend": "STRONG_FALLING"
       },
       "dex_volume": {
-        "latest_daily_usd": 1541775890.3899999,
-        "change_7d_vs_prev7_pct": -55.991527488016416,
-        "change_30d_vs_prev30_pct": -7.374792509666261,
+        "latest_daily_usd": 1536833366.9599998,
+        "change_7d_vs_prev7_pct": -56.92660099679485,
+        "change_30d_vs_prev30_pct": -8.864016722178093,
         "trend": "STRONG_FALLING"
       },
       "stablecoin_liquidity": {
-        "latest_usd": 129626352787.1,
-        "change_7d_pct": 0.6019955459008353,
-        "change_30d_pct": -1.4677394992598458,
+        "latest_usd": 129649071025.09,
+        "change_7d_pct": 0.6196269921919573,
+        "change_30d_pct": -1.4504707935096728,
         "trend": "FLAT"
       },
       "chain_fees": {
-        "latest_daily_usd": 9665055.249999996,
-        "change_7d_vs_prev7_pct": -57.41350267712271,
-        "change_30d_vs_prev30_pct": -3.2778210723434786,
+        "latest_daily_usd": 9388406.88,
+        "change_7d_vs_prev7_pct": -54.852500990324856,
+        "change_30d_vs_prev30_pct": -2.923041055638198,
         "trend": "STRONG_FALLING"
       },
       "protocol_tvl": {
@@ -118,27 +118,27 @@
         }
       },
       "chain_tvl": {
-        "latest_usd": 3870146188.0,
-        "change_7d_pct": -6.652285281081571,
-        "change_30d_pct": -18.251535767758586,
+        "latest_usd": 3831666120.0,
+        "change_7d_pct": -7.580422419974731,
+        "change_30d_pct": -19.06434394340475,
         "trend": "STRONG_FALLING"
       },
       "dex_volume": {
-        "latest_daily_usd": 453220700.0,
-        "change_7d_vs_prev7_pct": -47.27113160897331,
-        "change_30d_vs_prev30_pct": -21.54282439870444,
+        "latest_daily_usd": 1035321966.0,
+        "change_7d_vs_prev7_pct": -45.19299066499612,
+        "change_30d_vs_prev30_pct": -21.519100202894347,
         "trend": "STRONG_FALLING"
       },
       "stablecoin_liquidity": {
-        "latest_usd": 13083163128.18,
-        "change_7d_pct": -2.43771231841845,
-        "change_30d_pct": -8.232916058938788,
+        "latest_usd": 13083515703.45,
+        "change_7d_pct": -2.435083133902116,
+        "change_30d_pct": -8.230443048086544,
         "trend": "FALLING"
       },
       "chain_fees": {
-        "latest_daily_usd": 1111449.11,
-        "change_7d_vs_prev7_pct": -26.011237188582502,
-        "change_30d_vs_prev30_pct": -32.86802601155454,
+        "latest_daily_usd": 5948365.289999999,
+        "change_7d_vs_prev7_pct": -16.06139177491468,
+        "change_30d_vs_prev30_pct": -31.400578695026283,
         "trend": "STRONG_FALLING"
       },
       "protocol_tvl": {
@@ -309,11 +309,11 @@
         "quality": "NO_DATA"
       },
       "protocol_fees": {
-        "fees_24h_usd": 277359.0,
-        "fees_7d_usd": 2447341.0,
-        "fees_30d_usd": 9089219.0,
-        "change_7d_vs_prev7_pct": 11.403345458385704,
-        "change_30d_vs_prev30_pct": 16.155737717488037,
+        "fees_24h_usd": 280631.0,
+        "fees_7d_usd": 2450613.0,
+        "fees_30d_usd": 9092491.0,
+        "change_7d_vs_prev7_pct": 25.57276925292349,
+        "change_30d_vs_prev30_pct": 14.686793245395013,
         "trend": "STRONG_RISING"
       },
       "long_onchain_score_0_10": null,
