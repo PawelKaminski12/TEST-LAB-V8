@@ -1,6 +1,6 @@
 # V8 — HISTORIA ETF BTC / ETH
 
-Czas analizy: 2026-12-17T06:36:30.937328+00:00
+Czas analizy: 2026-12-17T14:35:12.302179+00:00
 
 ## WSPÓLNY OBRAZ: SZEROKIE ZAINTERESOWANIE INSTYTUCJONALNE SŁABNIE
 Ocena zainteresowania instytucjonalnego: **2.0/10**
@@ -9,10 +9,10 @@ Ocena zainteresowania instytucjonalnego: **2.0/10**
 - Ostatni zakończony dzień: **2026-12-16** — -281.6 mln USD.
 - Poprzedni zakończony dzień: -250.8 mln USD.
 - Zmiana względem poprzedniego dnia: -30.8 mln USD.
-- 5 zakończonych dni: -1 059.4 mln USD.
-- Zmiana tempa 5-dniowego: -617.4 mln USD.
-- 20 zakończonych dni: -5 250.2 mln USD.
-- 30 zakończonych dni: -7 315.0 mln USD.
+- 5 zakończonych dni: -1 063.6 mln USD.
+- Zmiana tempa 5-dniowego: -621.6 mln USD.
+- 20 zakończonych dni: -5 254.4 mln USD.
+- 30 zakończonych dni: -7 319.2 mln USD.
 - Seria: **ODPŁYW przez 5 kolejnych zakończonych dni**.
 - W ostatnich 20 dniach: 4 dni napływu i 16 dni odpływu.
 

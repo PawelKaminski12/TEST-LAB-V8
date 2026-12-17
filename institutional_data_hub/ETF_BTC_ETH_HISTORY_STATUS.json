@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-17T06:36:30.937328+00:00",
+  "generated_at_utc": "2026-12-17T14:35:12.302179+00:00",
   "engine": "V8_ETF_HISTORY_v1.0",
   "BTC": {
     "last_date": "2026-12-16",
     "last_flow_usdm": -281.6,
     "previous_flow_usdm": -250.8,
     "change_vs_previous_usdm": -30.80000000000001,
-    "sum_5d_usdm": -1059.4,
+    "sum_5d_usdm": -1063.6,
     "previous_5d_usdm": -442.0000000000001,
-    "acceleration_5d_usdm": -617.4,
-    "sum_20d_usdm": -5250.200000000001,
-    "sum_30d_usdm": -7315.0,
+    "acceleration_5d_usdm": -621.5999999999998,
+    "sum_20d_usdm": -5254.400000000001,
+    "sum_30d_usdm": -7319.2,
     "positive_days_20": 4,
     "negative_days_20": 16,
     "streak": {
