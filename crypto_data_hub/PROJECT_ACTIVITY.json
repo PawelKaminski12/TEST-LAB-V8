@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T16:14:44.239617+00:00",
+  "generated_at_utc": "2026-12-17T11:51:13.840984+00:00",
   "engine": "PROJECT_ACTIVITY_v0.1",
   "assets": [
     {
@@ -13,11 +13,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 130418039810.06001,
-        "change_7d_pct": 0.5993847146117837,
-        "change_30d_pct": -1.5024364164946347,
+        "latest_usd": 131438230010.24,
+        "change_7d_pct": 1.2394960516723508,
+        "change_30d_pct": -0.4373844130091564,
         "trend": "FLAT",
-        "rows": 3305
+        "rows": 3306
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -55,11 +55,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 13184077476.21,
-        "change_7d_pct": -2.3762048693403592,
-        "change_30d_pct": -8.074535394628434,
+        "latest_usd": 13087762688.230001,
+        "change_7d_pct": -4.573213294675749,
+        "change_30d_pct": -8.696446220128507,
         "trend": "FALLING",
-        "rows": 1681
+        "rows": 1682
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -81,8 +81,8 @@
       },
       "long_project_activity_score_0_10": 0,
       "long_project_activity_label": "STRONG_NEGATIVE",
-      "tactical_project_activity_score_0_10": 5,
-      "tactical_project_activity_label": "NEUTRAL",
+      "tactical_project_activity_score_0_10": 0,
+      "tactical_project_activity_label": "STRONG_NEGATIVE",
       "trusted": true,
       "role": "project/liquidity context only; never standalone buy/sell signal"
     },
@@ -104,27 +104,27 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 3057.0,
-        "sum_7d_usd": 1147143.0,
-        "sum_30d_usd": 4670870.0,
-        "change_7d_vs_prev7_pct": 0.6686125083806838,
-        "change_30d_vs_prev30_pct": 5.2841443661384435,
-        "trend": "FLAT",
-        "rows": 1101
+        "latest_daily_usd": 3150.0,
+        "sum_7d_usd": 23536.0,
+        "sum_30d_usd": 4670142.0,
+        "change_7d_vs_prev7_pct": -97.94898429582172,
+        "change_30d_vs_prev30_pct": 5.367510476077442,
+        "trend": "STRONG_FALLING",
+        "rows": 1102
       },
       "protocol_revenue": {
         "latest_daily_usd": 0.0,
-        "sum_7d_usd": 1112590.0,
+        "sum_7d_usd": 0.0,
         "sum_30d_usd": 4550821.0,
-        "change_7d_vs_prev7_pct": -2.806120666158829,
+        "change_7d_vs_prev7_pct": -100.0,
         "change_30d_vs_prev30_pct": 7.52994404962215,
-        "trend": "FLAT",
-        "rows": 839
+        "trend": "STRONG_FALLING",
+        "rows": 840
       },
       "long_project_activity_score_0_10": 10,
       "long_project_activity_label": "STRONG_POSITIVE",
-      "tactical_project_activity_score_0_10": 5,
-      "tactical_project_activity_label": "NEUTRAL",
+      "tactical_project_activity_score_0_10": 0,
+      "tactical_project_activity_label": "STRONG_NEGATIVE",
       "trusted": true,
       "role": "project/liquidity context only; never standalone buy/sell signal"
     },
@@ -146,27 +146,27 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 277725.0,
-        "sum_7d_usd": 2450368.0,
-        "sum_30d_usd": 9064437.0,
-        "change_7d_vs_prev7_pct": 25.57276925292349,
-        "change_30d_vs_prev30_pct": 14.686793245395013,
+        "latest_daily_usd": 279508.0,
+        "sum_7d_usd": 2451241.0,
+        "sum_30d_usd": 9070742.0,
+        "change_7d_vs_prev7_pct": 25.388045775692557,
+        "change_30d_vs_prev30_pct": 14.039890329504324,
         "trend": "STRONG_RISING",
-        "rows": 615
+        "rows": 616
       },
       "protocol_revenue": {
         "latest_daily_usd": 0.0,
-        "sum_7d_usd": 15238.0,
-        "sum_30d_usd": 28839.0,
-        "change_7d_vs_prev7_pct": 12.03587971472686,
+        "sum_7d_usd": 11463.0,
+        "sum_30d_usd": 31245.0,
+        "change_7d_vs_prev7_pct": -42.053381862299055,
         "change_30d_vs_prev30_pct": null,
-        "trend": "RISING",
-        "rows": 615
+        "trend": "STRONG_FALLING",
+        "rows": 616
       },
       "long_project_activity_score_0_10": 10,
       "long_project_activity_label": "STRONG_POSITIVE",
-      "tactical_project_activity_score_0_10": 10,
-      "tactical_project_activity_label": "STRONG_POSITIVE",
+      "tactical_project_activity_score_0_10": 5,
+      "tactical_project_activity_label": "NEUTRAL",
       "trusted": true,
       "role": "project/liquidity context only; never standalone buy/sell signal"
     }
