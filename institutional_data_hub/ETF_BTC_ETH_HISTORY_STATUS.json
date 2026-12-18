@@ -1,43 +1,43 @@
 {
-  "generated_at_utc": "2026-12-18T02:40:49.971406+00:00",
+  "generated_at_utc": "2026-12-18T09:59:56.783580+00:00",
   "engine": "V8_ETF_HISTORY_v1.0",
   "BTC": {
-    "last_date": "2026-12-16",
-    "last_flow_usdm": -281.6,
-    "previous_flow_usdm": -250.8,
-    "change_vs_previous_usdm": -30.80000000000001,
-    "sum_5d_usdm": -1063.6,
-    "previous_5d_usdm": -442.0000000000001,
-    "acceleration_5d_usdm": -621.5999999999998,
-    "sum_20d_usdm": -5254.400000000001,
-    "sum_30d_usdm": -7319.2,
+    "last_date": "2026-12-17",
+    "last_flow_usdm": -89.4,
+    "previous_flow_usdm": -281.6,
+    "change_vs_previous_usdm": 192.20000000000002,
+    "sum_5d_usdm": -1112.2,
+    "previous_5d_usdm": 232.7999999999999,
+    "acceleration_5d_usdm": -1345.0,
+    "sum_20d_usdm": -5037.3,
+    "sum_30d_usdm": -7483.199999999999,
     "positive_days_20": 4,
     "negative_days_20": 16,
     "streak": {
       "direction": "ODPŁYW",
-      "days": 5
+      "days": 6
     }
   },
   "ETH": {
-    "last_date": "2026-12-16",
-    "last_flow_usdm": -12.0,
-    "previous_flow_usdm": 14.0,
-    "change_vs_previous_usdm": -26.0,
-    "sum_5d_usdm": -28.4,
-    "previous_5d_usdm": -263.1,
-    "acceleration_5d_usdm": 234.70000000000002,
-    "sum_20d_usdm": -986.1,
-    "sum_30d_usdm": -1562.7,
-    "positive_days_20": 3,
-    "negative_days_20": 17,
+    "last_date": "2026-12-17",
+    "last_flow_usdm": 49.2,
+    "previous_flow_usdm": -12.0,
+    "change_vs_previous_usdm": 61.2,
+    "sum_5d_usdm": 1.7000000000000028,
+    "previous_5d_usdm": -88.69999999999999,
+    "acceleration_5d_usdm": 90.39999999999999,
+    "sum_20d_usdm": -897.0999999999999,
+    "sum_30d_usdm": -1566.5,
+    "positive_days_20": 4,
+    "negative_days_20": 16,
     "streak": {
-      "direction": "ODPŁYW",
+      "direction": "NAPŁYW",
       "days": 1
     }
   },
   "global_institutional_interest": {
-    "score_0_10": 2.0,
-    "label_pl": "SZEROKIE ZAINTERESOWANIE INSTYTUCJONALNE SŁABNIE"
+    "score_0_10": 5.0,
+    "label_pl": "PRZEPŁYWY BTC I ETH SĄ ROZBIEŻNE"
   },
   "rules": {
     "closed_days_only": true,
