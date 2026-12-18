@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T11:43:29.078865+00:00",
+  "generated_at_utc": "2026-12-18T11:23:31.700668+00:00",
   "engine": "ONCHAIN_ACTIVITY_v0.6",
   "assets": [
     {
@@ -38,27 +38,27 @@
         }
       },
       "chain_tvl": {
-        "latest_usd": 31205386707.0,
-        "change_7d_pct": -5.312910209816469,
-        "change_30d_pct": -16.63607890850648,
-        "trend": "STRONG_FALLING"
+        "latest_usd": 31415255969.0,
+        "change_7d_pct": -2.136306460482329,
+        "change_30d_pct": -15.976271968927346,
+        "trend": "FALLING"
       },
       "dex_volume": {
-        "latest_daily_usd": 1547915534.77,
-        "change_7d_vs_prev7_pct": -48.50442347363332,
-        "change_30d_vs_prev30_pct": -8.570163994491963,
+        "latest_daily_usd": 1397445619.7499998,
+        "change_7d_vs_prev7_pct": -39.606196808031235,
+        "change_30d_vs_prev30_pct": -9.593180193966633,
         "trend": "STRONG_FALLING"
       },
       "stablecoin_liquidity": {
-        "latest_usd": 130118084808.14,
-        "change_7d_pct": 0.8301558639240758,
-        "change_30d_pct": -0.8031638061416158,
+        "latest_usd": 130221457783.34,
+        "change_7d_pct": 0.7399007029727844,
+        "change_30d_pct": -0.8621190569539028,
         "trend": "FLAT"
       },
       "chain_fees": {
-        "latest_daily_usd": 11944656.749999998,
-        "change_7d_vs_prev7_pct": -49.24745032255823,
-        "change_30d_vs_prev30_pct": -1.1172326120085008,
+        "latest_daily_usd": 16544085.499999993,
+        "change_7d_vs_prev7_pct": -25.621896514751498,
+        "change_30d_vs_prev30_pct": -0.41887739996998574,
         "trend": "STRONG_FALLING"
       },
       "protocol_tvl": {
@@ -118,27 +118,27 @@
         }
       },
       "chain_tvl": {
-        "latest_usd": 3939384107.0,
-        "change_7d_pct": -7.4475140649933,
-        "change_30d_pct": -17.202530503320133,
+        "latest_usd": 3869914252.0,
+        "change_7d_pct": -3.9343420100412696,
+        "change_30d_pct": -20.157593388830286,
         "trend": "STRONG_FALLING"
       },
       "dex_volume": {
-        "latest_daily_usd": 1098775759.76,
-        "change_7d_vs_prev7_pct": -36.9857380025686,
-        "change_30d_vs_prev30_pct": -21.735992585912,
+        "latest_daily_usd": 1026551703.67,
+        "change_7d_vs_prev7_pct": -29.993059720517635,
+        "change_30d_vs_prev30_pct": -23.26767449944177,
         "trend": "STRONG_FALLING"
       },
       "stablecoin_liquidity": {
-        "latest_usd": 12989546570.94,
-        "change_7d_pct": -4.632601196349418,
-        "change_30d_pct": -8.853131244243539,
+        "latest_usd": 12999142756.65,
+        "change_7d_pct": -0.9335961730778441,
+        "change_30d_pct": -6.386315411979315,
         "trend": "FALLING"
       },
       "chain_fees": {
-        "latest_daily_usd": 5967663.729999998,
-        "change_7d_vs_prev7_pct": -7.1712749833389715,
-        "change_30d_vs_prev30_pct": -31.16559178009528,
+        "latest_daily_usd": 5566763.6,
+        "change_7d_vs_prev7_pct": -16.42937797979561,
+        "change_30d_vs_prev30_pct": -32.57691022000224,
         "trend": "STRONG_FALLING"
       },
       "protocol_tvl": {
@@ -158,7 +158,7 @@
       },
       "long_onchain_score_0_10": 0,
       "long_onchain_label": "STRONG_NEGATIVE",
-      "tactical_onchain_score_0_10": 0,
+      "tactical_onchain_score_0_10": 1,
       "tactical_onchain_label": "STRONG_NEGATIVE",
       "role": "context only; never standalone trade signal"
     },
@@ -309,12 +309,12 @@
         "quality": "NO_DATA"
       },
       "protocol_fees": {
-        "fees_24h_usd": 282087.0,
-        "fees_7d_usd": 2454730.0,
-        "fees_30d_usd": 9068799.0,
-        "change_7d_vs_prev7_pct": 25.388045775692557,
-        "change_30d_vs_prev30_pct": 14.039890329504324,
-        "trend": "STRONG_RISING"
+        "fees_24h_usd": 285469.0,
+        "fees_7d_usd": 2457202.0,
+        "fees_30d_usd": 9076703.0,
+        "change_7d_vs_prev7_pct": -0.00825546209949346,
+        "change_30d_vs_prev30_pct": 14.92446451727849,
+        "trend": "RISING"
       },
       "long_onchain_score_0_10": null,
       "long_onchain_label": "INSUFFICIENT_QUALITY",
