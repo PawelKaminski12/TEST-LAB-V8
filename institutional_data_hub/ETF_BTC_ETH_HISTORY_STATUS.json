@@ -1,38 +1,38 @@
 {
-  "generated_at_utc": "2026-12-19T00:52:15.000017+00:00",
+  "generated_at_utc": "2026-12-19T06:54:07.739339+00:00",
   "engine": "V8_ETF_HISTORY_v1.0",
   "BTC": {
-    "last_date": "2026-12-17",
-    "last_flow_usdm": -89.4,
-    "previous_flow_usdm": -281.6,
-    "change_vs_previous_usdm": 192.20000000000002,
-    "sum_5d_usdm": -1112.2,
-    "previous_5d_usdm": 232.7999999999999,
-    "acceleration_5d_usdm": -1345.0,
-    "sum_20d_usdm": -5037.3,
-    "sum_30d_usdm": -7483.199999999999,
-    "positive_days_20": 4,
-    "negative_days_20": 16,
-    "streak": {
-      "direction": "ODPŁYW",
-      "days": 6
-    }
-  },
-  "ETH": {
-    "last_date": "2026-12-17",
-    "last_flow_usdm": 49.2,
-    "previous_flow_usdm": -12.0,
-    "change_vs_previous_usdm": 61.2,
-    "sum_5d_usdm": 1.7000000000000028,
-    "previous_5d_usdm": -88.69999999999999,
-    "acceleration_5d_usdm": 90.39999999999999,
-    "sum_20d_usdm": -897.0999999999999,
-    "sum_30d_usdm": -1566.5,
-    "positive_days_20": 4,
-    "negative_days_20": 16,
+    "last_date": "2026-12-18",
+    "last_flow_usdm": 12.6,
+    "previous_flow_usdm": -89.4,
+    "change_vs_previous_usdm": 102.0,
+    "sum_5d_usdm": -902.4,
+    "previous_5d_usdm": 571.3000000000002,
+    "acceleration_5d_usdm": -1473.7000000000003,
+    "sum_20d_usdm": -4442.4,
+    "sum_30d_usdm": -7040.399999999999,
+    "positive_days_20": 5,
+    "negative_days_20": 15,
     "streak": {
       "direction": "NAPŁYW",
       "days": 1
+    }
+  },
+  "ETH": {
+    "last_date": "2026-12-18",
+    "last_flow_usdm": 43.0,
+    "previous_flow_usdm": 49.2,
+    "change_vs_previous_usdm": -6.200000000000003,
+    "sum_5d_usdm": 47.7,
+    "previous_5d_usdm": -21.700000000000003,
+    "acceleration_5d_usdm": 69.4,
+    "sum_20d_usdm": -722.9,
+    "sum_30d_usdm": -1423.6,
+    "positive_days_20": 5,
+    "negative_days_20": 15,
+    "streak": {
+      "direction": "NAPŁYW",
+      "days": 2
     }
   },
   "global_institutional_interest": {
