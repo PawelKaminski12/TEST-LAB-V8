@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-20T01:04:09.376089+00:00",
-  "generated_at_new_york": "2026-12-19T20:04:09.376089-05:00",
+  "generated_at_utc": "2026-12-20T06:24:13.975669+00:00",
+  "generated_at_new_york": "2026-12-20T01:24:13.975669-05:00",
   "engine": "V8_ETF_BTC_ETH_MONITOR_v1.0",
   "assets": {
     "BTC": {
@@ -21,7 +21,7 @@
         "previous_5d_usdm": 571.3000000000002,
         "acceleration_5d_usdm": -1473.7000000000003
       },
-      "today_date": "2026-12-19",
+      "today_date": "2026-12-20",
       "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
       "today_flow_preview_usdm": null,
       "today_fund_completeness_pct": 0.0,
@@ -52,7 +52,7 @@
         "previous_5d_usdm": -21.700000000000003,
         "acceleration_5d_usdm": 69.4
       },
-      "today_date": "2026-12-19",
+      "today_date": "2026-12-20",
       "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
       "today_flow_preview_usdm": null,
       "today_fund_completeness_pct": 0.0,
