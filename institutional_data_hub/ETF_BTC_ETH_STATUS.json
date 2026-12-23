@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-23T17:22:01.589536+00:00",
-  "generated_at_new_york": "2026-12-23T12:22:01.589536-05:00",
+  "generated_at_utc": "2026-12-23T23:00:00.016795+00:00",
+  "generated_at_new_york": "2026-12-23T18:00:00.016795-05:00",
   "engine": "V8_ETF_BTC_ETH_MONITOR_v1.0",
   "assets": {
     "BTC": {
