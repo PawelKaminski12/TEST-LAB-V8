@@ -1,38 +1,36 @@
 {
-  "generated_at_utc": "2026-12-23T02:52:05.204333+00:00",
+  "generated_at_utc": "2026-12-23T10:49:21.146583+00:00",
   "engine": "V8_ETF_BTC_ETH_CONFIRMATION_v1.0",
   "assets": {
     "BTC": {
       "asset": "BTC",
       "quality": {
-        "score_0_100": 90,
+        "score_0_100": 100,
         "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
-        "reasons_pl": [
-          "OSTATNI ZAMKNIĘTY DZIEŃ MA KILKA DNI"
-        ]
+        "reasons_pl": []
       },
-      "last_closed_date": "2026-12-21",
-      "last_closed_flow_usdm": -216.6,
-      "closed_5d_usdm": -825.8000000000001,
-      "closed_20d_usdm": -3989.8,
-      "closed_30d_usdm": -6845.1,
+      "last_closed_date": "2026-12-22",
+      "last_closed_flow_usdm": -77.3,
+      "closed_5d_usdm": -652.3,
+      "closed_20d_usdm": -3497.4000000000005,
+      "closed_30d_usdm": -6721.4,
       "flow_trend_pl": "ODPŁYW PRZYSPIESZA",
-      "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
-      "today_preview_usdm": -85.6,
-      "today_completeness_pct": 83.3,
+      "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
+      "today_preview_usdm": null,
+      "today_completeness_pct": 0.0,
       "price_ret5_pct": 4.492849953362432,
       "price_ret20_pct": 4.016771281300402,
       "price_vs_etf_5d": {
         "horizon": "5D",
         "price_change_pct": 4.492849953362432,
-        "etf_flow_usdm": -825.8000000000001,
+        "etf_flow_usdm": -652.3,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
       "price_vs_etf_20d": {
         "horizon": "20D",
         "price_change_pct": 4.016771281300402,
-        "etf_flow_usdm": -3989.8,
+        "etf_flow_usdm": -3497.4000000000005,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
@@ -43,34 +41,32 @@
     "ETH": {
       "asset": "ETH",
       "quality": {
-        "score_0_100": 90,
+        "score_0_100": 100,
         "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
-        "reasons_pl": [
-          "OSTATNI ZAMKNIĘTY DZIEŃ MA KILKA DNI"
-        ]
+        "reasons_pl": []
       },
-      "last_closed_date": "2026-12-21",
-      "last_closed_flow_usdm": 26.6,
-      "closed_5d_usdm": 120.80000000000001,
-      "closed_20d_usdm": -598.9999999999999,
-      "closed_30d_usdm": -1303.7,
+      "last_closed_date": "2026-12-22",
+      "last_closed_flow_usdm": -32.5,
+      "closed_5d_usdm": 74.30000000000001,
+      "closed_20d_usdm": -546.5999999999999,
+      "closed_30d_usdm": -1151.6000000000001,
       "flow_trend_pl": "NAPŁYW PRZYSPIESZA",
-      "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
-      "today_preview_usdm": 0.0,
-      "today_completeness_pct": 81.8,
+      "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
+      "today_preview_usdm": null,
+      "today_completeness_pct": 0.0,
       "price_ret5_pct": 2.530983786767438,
       "price_ret20_pct": 6.755095200914485,
       "price_vs_etf_5d": {
         "horizon": "5D",
         "price_change_pct": 2.530983786767438,
-        "etf_flow_usdm": 120.80000000000001,
+        "etf_flow_usdm": 74.30000000000001,
         "label_pl": "CENA I ETF POTWIERDZAJĄ SIĘ — NAPŁYW WSPIERA WZROST",
         "confirmation_adjustment": 0.5
       },
       "price_vs_etf_20d": {
         "horizon": "20D",
         "price_change_pct": 6.755095200914485,
-        "etf_flow_usdm": -598.9999999999999,
+        "etf_flow_usdm": -546.5999999999999,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
@@ -82,10 +78,10 @@
   "global_institutional_interest": {
     "score_0_10": 5.0,
     "label_pl": "KAPITAŁ INSTYTUCJONALNY JEST PODZIELONY MIĘDZY BTC I ETH",
-    "btc_closed_5d_usdm": -825.8000000000001,
-    "eth_closed_5d_usdm": 120.80000000000001,
-    "btc_acceleration_5d_usdm": -889.9000000000001,
-    "eth_acceleration_5d_usdm": 155.4,
+    "btc_closed_5d_usdm": -652.3,
+    "eth_closed_5d_usdm": 74.30000000000001,
+    "btc_acceleration_5d_usdm": -47.39999999999998,
+    "eth_acceleration_5d_usdm": 84.60000000000001,
     "role": "kontekst instytucjonalny, nie samodzielny sygnał kupna lub sprzedaży"
   },
   "rules": {
