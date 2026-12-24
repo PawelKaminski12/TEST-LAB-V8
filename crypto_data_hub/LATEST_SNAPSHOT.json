@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-23T12:20:36.085013+00:00",
-  "target_date": "2026-12-22",
+  "generated_at_utc": "2026-12-24T12:29:45.375940+00:00",
+  "target_date": "2026-12-23",
   "sources": {
     "prices": "Binance Vision spot 1D archives",
     "market_cap": "CoinGecko /global + /coins/markets",
@@ -8,167 +8,167 @@
     "stablecoin_liquidity": "DefiLlama stablecoins API"
   },
   "btc_regime": {
-    "close": 48033.77,
+    "close": 47067.71,
     "above_sma50": false,
     "above_sma200": false,
     "sma50_rising_20d": false,
-    "drawdown_365d_pct": -50.45602050833931,
-    "return_20d_pct": -18.49680401216056
+    "drawdown_365d_pct": -51.45245399310874,
+    "return_20d_pct": -10.94627076224015
   },
   "eth_regime": {
-    "close": 1546.79,
+    "close": 1526.26,
     "above_sma50": false,
     "above_sma200": false,
     "sma50_rising_20d": false,
-    "drawdown_365d_pct": -53.894876777985765,
-    "return_20d_pct": -6.093518541003917
+    "drawdown_365d_pct": -54.506813873356144,
+    "return_20d_pct": -5.463126989829414
   },
   "relative_strength": {
     "ETH_BTC": {
-      "value": 0.03220213612214907,
+      "value": 0.03242690158497195,
       "above_sma50": true,
       "sma50_rising_20d": true,
-      "change_5d_pct": 0.4425366327856395,
-      "change_10d_pct": 5.162613201842903,
-      "change_20d_pct": 15.21815840572347,
-      "change_50d_pct": 9.779002629887978
+      "change_5d_pct": -2.1461195583688863,
+      "change_10d_pct": 5.014066101232961,
+      "change_20d_pct": 6.157118651114057,
+      "change_50d_pct": 10.410665500081118
     },
     "SOL_BTC": {
-      "value": 0.0012576568526684456,
+      "value": 0.001258612326794739,
       "above_sma50": true,
       "sma50_rising_20d": false,
-      "change_5d_pct": 0.5125139498246334,
-      "change_10d_pct": 4.878980069932992,
-      "change_20d_pct": 5.05994728610899,
-      "change_50d_pct": 5.031712105435204
+      "change_5d_pct": -0.2754558016905606,
+      "change_10d_pct": 4.248250698355638,
+      "change_20d_pct": -3.2553247730444657,
+      "change_50d_pct": 5.013878006930916
     },
     "SOL_ETH": {
-      "value": 0.039055075349594966,
+      "value": 0.03881383250560193,
       "above_sma50": false,
       "sma50_rising_20d": false,
-      "change_5d_pct": 0.06966900616502958,
-      "change_10d_pct": -0.2697090945862124,
-      "change_20d_pct": -8.81650189533827,
-      "change_50d_pct": -4.324406681355908
+      "change_5d_pct": 1.9116909296143403,
+      "change_10d_pct": -0.7292503102765857,
+      "change_20d_pct": -8.866521194016741,
+      "change_50d_pct": -4.887922257063348
     },
     "LINK_BTC": {
-      "value": 0.00016400961240393999,
+      "value": 0.00016393404310513515,
       "above_sma50": true,
       "sma50_rising_20d": true,
-      "change_5d_pct": -1.410941922433362,
-      "change_10d_pct": 9.582212603680617,
-      "change_20d_pct": 9.206627786601441,
-      "change_50d_pct": 13.214974716220818
+      "change_5d_pct": -4.342258653920883,
+      "change_10d_pct": 8.231051484002627,
+      "change_20d_pct": 0.7726472398535078,
+      "change_50d_pct": 15.13714566466362
     },
     "LINK_ETH": {
-      "value": 0.005093128349679013,
+      "value": 0.005055495131891028,
       "above_sma50": false,
       "sma50_rising_20d": true,
-      "change_5d_pct": -1.8453123719836428,
-      "change_10d_pct": 4.202633680617107,
-      "change_20d_pct": -5.217520139449983,
-      "change_50d_pct": 3.1298991647036534
+      "change_5d_pct": -2.2443045545464946,
+      "change_10d_pct": 3.063385222764836,
+      "change_20d_pct": -5.072171776776124,
+      "change_50d_pct": 4.280818472721726
     },
     "AAVE_BTC": {
-      "value": 0.0019317659221834973,
+      "value": 0.001963554207332373,
       "above_sma50": true,
       "sma50_rising_20d": true,
-      "change_5d_pct": -5.480748497691456,
-      "change_10d_pct": 3.2444014308601554,
-      "change_20d_pct": 20.627565399107482,
-      "change_50d_pct": 17.249155403324522
+      "change_5d_pct": -6.849025060422442,
+      "change_10d_pct": 3.7606085364251918,
+      "change_20d_pct": 11.663486861212702,
+      "change_50d_pct": 19.676465751599448
     },
     "AAVE_ETH": {
-      "value": 0.059988750897018994,
+      "value": 0.06055324780836817,
       "above_sma50": true,
       "sma50_rising_20d": true,
-      "change_5d_pct": -5.897187913654955,
-      "change_10d_pct": -1.8240434623862156,
-      "change_20d_pct": 4.694925754962731,
-      "change_50d_pct": 6.804719112471491
+      "change_5d_pct": -4.806049060935091,
+      "change_10d_pct": -1.1936092100266138,
+      "change_20d_pct": 5.186998554656852,
+      "change_50d_pct": 8.392124265849588
     },
     "HBAR_BTC": {
-      "value": 9.67860736311141e-07,
+      "value": 9.694544306489522e-07,
       "above_sma50": true,
       "sma50_rising_20d": true,
-      "change_5d_pct": -7.890201386093098,
-      "change_10d_pct": -1.6960218513587422,
-      "change_20d_pct": 14.149905859859757,
-      "change_50d_pct": 6.6521163684932105
+      "change_5d_pct": -6.878568104567351,
+      "change_10d_pct": -2.251209619251837,
+      "change_20d_pct": 2.3955438365267367,
+      "change_50d_pct": 7.900542819174672
     },
     "HBAR_ETH": {
-      "value": 3.0055792964785136e-05,
+      "value": 2.98966100140212e-05,
       "above_sma50": false,
       "sma50_rising_20d": false,
-      "change_5d_pct": -8.296025068883816,
-      "change_10d_pct": -6.5219328850620535,
-      "change_20d_pct": -0.9271564140974853,
-      "change_50d_pct": -2.848346392740342
+      "change_5d_pct": -4.836240039577511,
+      "change_10d_pct": -6.918383403496731,
+      "change_20d_pct": -3.5434032709099506,
+      "change_50d_pct": -2.273442216417576
     },
     "ONDO_BTC": {
-      "value": 3.27477938958362e-06,
+      "value": 3.4354762532530267e-06,
       "above_sma50": false,
       "sma50_rising_20d": false,
-      "change_5d_pct": -28.781695521109395,
-      "change_10d_pct": -27.120274371454222,
-      "change_20d_pct": -30.1236181706682,
-      "change_50d_pct": -34.86394262292715
+      "change_5d_pct": -27.5832794239234,
+      "change_10d_pct": -23.43968793019172,
+      "change_20d_pct": -31.968611431478923,
+      "change_50d_pct": -31.824008005948123
     },
     "ONDO_ETH": {
-      "value": 0.0001016944769490364,
+      "value": 0.00010594525179196205,
       "above_sma50": false,
       "sma50_rising_20d": false,
-      "change_5d_pct": -29.095474022861232,
-      "change_10d_pct": -30.69806520624896,
-      "change_20d_pct": -39.35297804077669,
-      "change_50d_pct": -40.66619679842201
+      "change_5d_pct": -25.99504460196398,
+      "change_10d_pct": -27.09518361473159,
+      "change_20d_pct": -35.914435665773304,
+      "change_50d_pct": -38.25234936746054
     }
   },
   "market_rotation": {
-    "btc_dominance_pct": 53.936712881959025,
-    "eth_dominance_pct": 10.55191042036058,
-    "eth_btc_ratio": 0.03220213612214907,
-    "eth_btc_change_5d_pct": 0.4425366327856395,
-    "eth_btc_change_20d_pct": 15.21815840572347,
-    "V8_TOTAL3_EQ_usd": 624378033021.7031,
-    "V8_OTHERS_EQ_usd": 169944786314.70312,
-    "V8_OTHERS_BTC_EQ_ratio": 0.17844518992095706,
+    "btc_dominance_pct": 54.08039691083805,
+    "eth_dominance_pct": 10.627517698876304,
+    "eth_btc_ratio": 0.03242690158497195,
+    "eth_btc_change_5d_pct": -2.1461195583688863,
+    "eth_btc_change_20d_pct": 6.157118651114057,
+    "V8_TOTAL3_EQ_usd": 632859648862.4172,
+    "V8_OTHERS_EQ_usd": 174293044511.41724,
+    "V8_OTHERS_BTC_EQ_ratio": 0.17920230183415495,
     "note": "V8_EQ series are CoinGecko equivalents, not yet certified 1:1 with TradingView TOTAL3/OTHERS."
   },
   "etf_flows": {
     "BTC": {
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "flow_1d_usdm": 0.0,
-      "flow_5d_usdm": -370.7,
-      "flow_20d_usdm": -3266.0,
-      "flow_30d_usdm": -6626.400000000001,
-      "acceleration_5d_vs_prev5_usdm": 692.8999999999999,
-      "acceleration_20d_vs_prev20_usdm": 2160.7999999999993,
+      "flow_5d_usdm": -261.5,
+      "flow_20d_usdm": -2793.2000000000003,
+      "flow_30d_usdm": -6306.799999999999,
+      "acceleration_5d_vs_prev5_usdm": 850.7,
+      "acceleration_20d_vs_prev20_usdm": 3223.899999999999,
       "trend_label": "OUTFLOW_NEGATIVE",
-      "rows": 757,
+      "rows": 758,
       "primary_source": "Farside Investors",
       "transport": "haturatu/crypto-etf-flow mirror (30m refresh from Farside via headless Chrome)"
     },
     "ETH": {
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "flow_1d_usdm": 0.0,
-      "flow_5d_usdm": 86.30000000000001,
-      "flow_20d_usdm": -482.4999999999999,
-      "flow_30d_usdm": -1150.3,
-      "acceleration_5d_vs_prev5_usdm": 114.70000000000002,
-      "acceleration_20d_vs_prev20_usdm": 1019.0000000000001,
+      "flow_5d_usdm": 23.399999999999995,
+      "flow_20d_usdm": -427.7,
+      "flow_30d_usdm": -1019.2000000000002,
+      "acceleration_5d_vs_prev5_usdm": 21.699999999999992,
+      "acceleration_20d_vs_prev20_usdm": 1120.8999999999999,
       "trend_label": "INFLOW_ACCELERATING",
-      "rows": 619,
+      "rows": 620,
       "primary_source": "Farside Investors",
       "transport": "haturatu/crypto-etf-flow mirror (30m refresh from Farside via headless Chrome)"
     },
     "SOL": {
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "flow_1d_usdm": 0.0,
       "flow_5d_usdm": -6.4,
       "flow_20d_usdm": -20.5,
       "flow_30d_usdm": -20.5,
-      "acceleration_5d_vs_prev5_usdm": -13.7,
+      "acceleration_5d_vs_prev5_usdm": -6.9,
       "acceleration_20d_vs_prev20_usdm": null,
       "trend_label": "OUTFLOW_ACCELERATING",
       "rows": 14,
@@ -177,21 +177,21 @@
     }
   },
   "stablecoin_liquidity": {
-    "market_cap_usd": 278527804679.21,
-    "change_1d_pct": -0.19667098281590523,
-    "change_7d_pct": -0.775984825736209,
-    "change_14d_pct": -0.3085398589640409,
-    "change_30d_pct": -1.1010623081349813
+    "market_cap_usd": 278195771207.46,
+    "change_1d_pct": -0.2476945523824492,
+    "change_7d_pct": -0.820189077201372,
+    "change_14d_pct": -0.7155577477368058,
+    "change_30d_pct": -1.3031212941328807
   },
   "qa": {
     "binance_all_end_target": true,
-    "binance_min_rows": 509,
-    "btc_etf_rows": 757,
-    "eth_etf_rows": 619,
+    "binance_min_rows": 510,
+    "btc_etf_rows": 758,
+    "eth_etf_rows": 620,
     "sol_etf_rows": 14,
     "coingecko_total_positive": true,
-    "stablecoin_history_rows": 3312,
-    "eth_btc_history_rows": 509,
+    "stablecoin_history_rows": 3313,
+    "eth_btc_history_rows": 510,
     "etf_transport": "Farside mirror because direct Farside returned HTTP 403 on GitHub runner",
     "PASS": true
   }
