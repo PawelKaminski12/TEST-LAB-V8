@@ -1,30 +1,30 @@
 # V8 — HISTORIA ETF BTC / ETH
 
-Czas analizy: 2026-12-24T03:40:20.973704+00:00
+Czas analizy: 2026-12-24T11:54:21.074947+00:00
 
 ## WSPÓLNY OBRAZ: PRZEPŁYWY BTC I ETH SĄ ROZBIEŻNE
-Ocena zainteresowania instytucjonalnego: **5.0/10**
+Ocena zainteresowania instytucjonalnego: **6.5/10**
 
 ## BTC
-- Ostatni zakończony dzień: **2026-12-22** — -77.3 mln USD.
-- Poprzedni zakończony dzień: -216.6 mln USD.
-- Zmiana względem poprzedniego dnia: 139.3 mln USD.
-- 5 zakończonych dni: -652.3 mln USD.
-- Zmiana tempa 5-dniowego: -47.4 mln USD.
-- 20 zakończonych dni: -3 497.4 mln USD.
-- 30 zakończonych dni: -6 721.4 mln USD.
-- Seria: **ODPŁYW przez 2 kolejnych zakończonych dni**.
-- W ostatnich 20 dniach: 5 dni napływu i 15 dni odpływu.
+- Ostatni zakończony dzień: **2026-12-23** — 19.8 mln USD.
+- Poprzedni zakończony dzień: -77.3 mln USD.
+- Zmiana względem poprzedniego dnia: 97.1 mln USD.
+- 5 zakończonych dni: -350.9 mln USD.
+- Zmiana tempa 5-dniowego: 712.7 mln USD.
+- 20 zakończonych dni: -3 246.2 mln USD.
+- 30 zakończonych dni: -6 606.6 mln USD.
+- Seria: **NAPŁYW przez 1 kolejnych zakończonych dni**.
+- W ostatnich 20 dniach: 6 dni napływu i 14 dni odpływu.
 
 ## ETH
-- Ostatni zakończony dzień: **2026-12-22** — -32.5 mln USD.
-- Poprzedni zakończony dzień: 26.6 mln USD.
-- Zmiana względem poprzedniego dnia: -59.1 mln USD.
-- 5 zakończonych dni: 74.3 mln USD.
-- Zmiana tempa 5-dniowego: 84.6 mln USD.
-- 20 zakończonych dni: -546.6 mln USD.
-- 30 zakończonych dni: -1 151.6 mln USD.
-- Seria: **ODPŁYW przez 1 kolejnych zakończonych dni**.
+- Ostatni zakończony dzień: **2026-12-23** — -13.7 mln USD.
+- Poprzedni zakończony dzień: -32.5 mln USD.
+- Zmiana względem poprzedniego dnia: 18.8 mln USD.
+- 5 zakończonych dni: 72.6 mln USD.
+- Zmiana tempa 5-dniowego: 101.0 mln USD.
+- 20 zakończonych dni: -496.2 mln USD.
+- 30 zakończonych dni: -1 164.0 mln USD.
+- Seria: **ODPŁYW przez 2 kolejnych zakończonych dni**.
 - W ostatnich 20 dniach: 6 dni napływu i 14 dni odpływu.
 
 Historia obejmuje wyłącznie zakończone dni ETF. Dzisiejsze dane wstępne nie zmieniają tej oceny.
