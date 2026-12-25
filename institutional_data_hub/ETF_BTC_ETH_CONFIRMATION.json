@@ -1,76 +1,72 @@
 {
-  "generated_at_utc": "2026-12-24T23:44:52.542084+00:00",
+  "generated_at_utc": "2026-12-25T06:54:22.964010+00:00",
   "engine": "V8_ETF_BTC_ETH_CONFIRMATION_v1.0",
   "assets": {
     "BTC": {
       "asset": "BTC",
       "quality": {
-        "score_0_100": 97,
+        "score_0_100": 100,
         "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
-        "reasons_pl": [
-          "DZISIAJ DANE SĄ CZĘŚCIOWE"
-        ]
+        "reasons_pl": []
       },
-      "last_closed_date": "2026-12-23",
-      "last_closed_flow_usdm": 19.8,
-      "closed_5d_usdm": -350.9,
-      "closed_20d_usdm": -3246.2,
-      "closed_30d_usdm": -6606.6,
-      "flow_trend_pl": "ODPŁYW KAPITAŁU, ALE PRESJA SŁABNIE",
-      "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
-      "today_preview_usdm": 0.0,
-      "today_completeness_pct": 8.3,
+      "last_closed_date": "2026-12-24",
+      "last_closed_flow_usdm": 281.7,
+      "closed_5d_usdm": 20.19999999999999,
+      "closed_20d_usdm": -2511.5000000000005,
+      "closed_30d_usdm": -6025.099999999999,
+      "flow_trend_pl": "NAPŁYW PRZYSPIESZA",
+      "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
+      "today_preview_usdm": null,
+      "today_completeness_pct": 0.0,
       "price_ret5_pct": 4.492849953362432,
       "price_ret20_pct": 4.016771281300402,
       "price_vs_etf_5d": {
         "horizon": "5D",
         "price_change_pct": 4.492849953362432,
-        "etf_flow_usdm": -350.9,
-        "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
-        "confirmation_adjustment": -0.5
+        "etf_flow_usdm": 20.19999999999999,
+        "label_pl": "CENA I ETF POTWIERDZAJĄ SIĘ — NAPŁYW WSPIERA WZROST",
+        "confirmation_adjustment": 0.5
       },
       "price_vs_etf_20d": {
         "horizon": "20D",
         "price_change_pct": 4.016771281300402,
-        "etf_flow_usdm": -3246.2,
+        "etf_flow_usdm": -2511.5000000000005,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
       "overall_confirmation_pl": "UWAGA — CENA ROŚNIE BEZ PEŁNEGO POTWIERDZENIA ETF",
-      "confirmation_adjustment": -0.5,
+      "confirmation_adjustment": 0.0,
       "role": "dodatkowy filtr jakości ruchu; nie nadpisuje blokad LONG ani TACTICAL"
     },
     "ETH": {
       "asset": "ETH",
       "quality": {
-        "score_0_100": 97,
+        "score_0_100": 100,
         "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
-        "reasons_pl": [
-          "DZISIAJ DANE SĄ CZĘŚCIOWE"
-        ]
+        "reasons_pl": []
       },
-      "last_closed_date": "2026-12-23",
-      "last_closed_flow_usdm": -13.7,
-      "closed_5d_usdm": 72.60000000000001,
-      "closed_20d_usdm": -496.1999999999999,
-      "closed_30d_usdm": -1164.0,
+      "last_closed_date": "2026-12-24",
+      "last_closed_flow_usdm": 36.4,
+      "closed_5d_usdm": 59.8,
+      "closed_20d_usdm": -391.3,
+      "closed_30d_usdm": -982.8000000000002,
       "flow_trend_pl": "NAPŁYW PRZYSPIESZA",
-      "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
-      "today_preview_usdm": 0.0,
-      "today_completeness_pct": 9.1,
+      "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
+      "today_preview_usdm": null,
+      "today_completeness_pct": 0.0,
       "price_ret5_pct": 2.530983786767438,
       "price_ret20_pct": 6.755095200914485,
       "price_vs_etf_5d": {
         "horizon": "5D",
         "price_change_pct": 2.530983786767438,
-        "etf_flow_usdm": 72.60000000000001,
+        "etf_flow_usdm": 59.8,
         "label_pl": "CENA I ETF POTWIERDZAJĄ SIĘ — NAPŁYW WSPIERA WZROST",
         "confirmation_adjustment": 0.5
       },
       "price_vs_etf_20d": {
         "horizon": "20D",
         "price_change_pct": 6.755095200914485,
-        "etf_flow_usdm": -496.1999999999999,
+        "etf_flow_usdm": -391.3,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
@@ -80,12 +76,12 @@
     }
   },
   "global_institutional_interest": {
-    "score_0_10": 6.5,
-    "label_pl": "KAPITAŁ INSTYTUCJONALNY JEST PODZIELONY MIĘDZY BTC I ETH",
-    "btc_closed_5d_usdm": -350.9,
-    "eth_closed_5d_usdm": 72.60000000000001,
-    "btc_acceleration_5d_usdm": 712.6999999999999,
-    "eth_acceleration_5d_usdm": 101.0,
+    "score_0_10": 9.5,
+    "label_pl": "SZEROKIE ZAINTERESOWANIE INSTYTUCJONALNE ROŚNIE",
+    "btc_closed_5d_usdm": 20.19999999999999,
+    "eth_closed_5d_usdm": 59.8,
+    "btc_acceleration_5d_usdm": 1132.4,
+    "eth_acceleration_5d_usdm": 58.099999999999994,
     "role": "kontekst instytucjonalny, nie samodzielny sygnał kupna lub sprzedaży"
   },
   "rules": {
