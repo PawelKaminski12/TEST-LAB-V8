@@ -1,31 +1,31 @@
 # V8 — HISTORIA ETF BTC / ETH
 
-Czas analizy: 2026-12-24T23:45:10.210396+00:00
+Czas analizy: 2026-12-25T06:54:30.845063+00:00
 
-## WSPÓLNY OBRAZ: PRZEPŁYWY BTC I ETH SĄ ROZBIEŻNE
-Ocena zainteresowania instytucjonalnego: **6.5/10**
+## WSPÓLNY OBRAZ: SZEROKIE ZAINTERESOWANIE INSTYTUCJONALNE ROŚNIE
+Ocena zainteresowania instytucjonalnego: **9.5/10**
 
 ## BTC
-- Ostatni zakończony dzień: **2026-12-23** — 19.8 mln USD.
-- Poprzedni zakończony dzień: -77.3 mln USD.
-- Zmiana względem poprzedniego dnia: 97.1 mln USD.
-- 5 zakończonych dni: -350.9 mln USD.
-- Zmiana tempa 5-dniowego: 712.7 mln USD.
-- 20 zakończonych dni: -3 246.2 mln USD.
-- 30 zakończonych dni: -6 606.6 mln USD.
-- Seria: **NAPŁYW przez 1 kolejnych zakończonych dni**.
-- W ostatnich 20 dniach: 6 dni napływu i 14 dni odpływu.
+- Ostatni zakończony dzień: **2026-12-24** — 281.7 mln USD.
+- Poprzedni zakończony dzień: 19.8 mln USD.
+- Zmiana względem poprzedniego dnia: 261.9 mln USD.
+- 5 zakończonych dni: 20.2 mln USD.
+- Zmiana tempa 5-dniowego: 1 132.4 mln USD.
+- 20 zakończonych dni: -2 511.5 mln USD.
+- 30 zakończonych dni: -6 025.1 mln USD.
+- Seria: **NAPŁYW przez 2 kolejnych zakończonych dni**.
+- W ostatnich 20 dniach: 7 dni napływu i 13 dni odpływu.
 
 ## ETH
-- Ostatni zakończony dzień: **2026-12-23** — -13.7 mln USD.
-- Poprzedni zakończony dzień: -32.5 mln USD.
-- Zmiana względem poprzedniego dnia: 18.8 mln USD.
-- 5 zakończonych dni: 72.6 mln USD.
-- Zmiana tempa 5-dniowego: 101.0 mln USD.
-- 20 zakończonych dni: -496.2 mln USD.
-- 30 zakończonych dni: -1 164.0 mln USD.
-- Seria: **ODPŁYW przez 2 kolejnych zakończonych dni**.
-- W ostatnich 20 dniach: 6 dni napływu i 14 dni odpływu.
+- Ostatni zakończony dzień: **2026-12-24** — 36.4 mln USD.
+- Poprzedni zakończony dzień: -13.7 mln USD.
+- Zmiana względem poprzedniego dnia: 50.1 mln USD.
+- 5 zakończonych dni: 59.8 mln USD.
+- Zmiana tempa 5-dniowego: 58.1 mln USD.
+- 20 zakończonych dni: -391.3 mln USD.
+- 30 zakończonych dni: -982.8 mln USD.
+- Seria: **NAPŁYW przez 1 kolejnych zakończonych dni**.
+- W ostatnich 20 dniach: 7 dni napływu i 13 dni odpływu.
 
 Historia obejmuje wyłącznie zakończone dni ETF. Dzisiejsze dane wstępne nie zmieniają tej oceny.
 Warstwa jest badawcza i nie wykonuje transakcji.
