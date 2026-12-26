@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T12:30:28.240426+00:00",
+  "generated_at_utc": "2026-12-26T11:52:21.993400+00:00",
   "engine": "PROJECT_ACTIVITY_v0.1",
   "assets": [
     {
@@ -13,11 +13,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 131502846393.52,
-        "change_7d_pct": -0.06687737474003752,
-        "change_30d_pct": 1.963654966745798,
+        "latest_usd": 131926832701.59999,
+        "change_7d_pct": 0.3547873612559149,
+        "change_30d_pct": 2.234695243171747,
         "trend": "FLAT",
-        "rows": 3314
+        "rows": 3315
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -55,11 +55,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 12904954045.84,
-        "change_7d_pct": -1.5991786195778568,
-        "change_30d_pct": -4.538552456987177,
+        "latest_usd": 12759149335.210001,
+        "change_7d_pct": -1.6864836826621987,
+        "change_30d_pct": -4.323143602084034,
         "trend": "FALLING",
-        "rows": 1690
+        "rows": 1691
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -104,27 +104,27 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 1123335.0,
-        "sum_7d_usd": 2266186.0,
-        "sum_30d_usd": 6851082.0,
-        "change_7d_vs_prev7_pct": 96.04329554085689,
-        "change_30d_vs_prev30_pct": 50.75410255953241,
-        "trend": "STRONG_RISING",
-        "rows": 1110
+        "latest_daily_usd": 1203.0,
+        "sum_7d_usd": 1138967.0,
+        "sum_30d_usd": 4594166.0,
+        "change_7d_vs_prev7_pct": -1.609368372585629,
+        "change_30d_vs_prev30_pct": -19.05728577912211,
+        "trend": "FALLING",
+        "rows": 1111
       },
       "protocol_revenue": {
-        "latest_daily_usd": 1134268.0,
-        "sum_7d_usd": 2268536.0,
-        "sum_30d_usd": 6814124.0,
-        "change_7d_vs_prev7_pct": 96.02579878057212,
-        "change_30d_vs_prev30_pct": 57.11143411031448,
-        "trend": "STRONG_RISING",
-        "rows": 848
+        "latest_daily_usd": 0.0,
+        "sum_7d_usd": 1134268.0,
+        "sum_30d_usd": 4548834.0,
+        "change_7d_vs_prev7_pct": -1.9871006097139432,
+        "change_30d_vs_prev30_pct": -16.812194252169377,
+        "trend": "FALLING",
+        "rows": 849
       },
-      "long_project_activity_score_0_10": 10,
-      "long_project_activity_label": "STRONG_POSITIVE",
-      "tactical_project_activity_score_0_10": 10,
-      "tactical_project_activity_label": "STRONG_POSITIVE",
+      "long_project_activity_score_0_10": 0,
+      "long_project_activity_label": "STRONG_NEGATIVE",
+      "tactical_project_activity_score_0_10": 5,
+      "tactical_project_activity_label": "NEUTRAL",
       "trusted": true,
       "role": "project/liquidity context only; never standalone buy/sell signal"
     },
@@ -146,22 +146,22 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 275496.0,
-        "sum_7d_usd": 1969753.0,
-        "sum_30d_usd": 9160549.0,
-        "change_7d_vs_prev7_pct": -10.762770452158765,
-        "change_30d_vs_prev30_pct": 18.29595590253048,
+        "latest_daily_usd": 245823.0,
+        "sum_7d_usd": 1939147.0,
+        "sum_30d_usd": 9138451.0,
+        "change_7d_vs_prev7_pct": -12.272860936559859,
+        "change_30d_vs_prev30_pct": 18.368519827950557,
         "trend": "RISING",
-        "rows": 624
+        "rows": 625
       },
       "protocol_revenue": {
         "latest_daily_usd": 0.0,
-        "sum_7d_usd": 30504.0,
-        "sum_30d_usd": 75853.0,
-        "change_7d_vs_prev7_pct": 30.90160065227654,
+        "sum_7d_usd": 30417.0,
+        "sum_30d_usd": 77196.0,
+        "change_7d_vs_prev7_pct": 24.227077802736364,
         "change_30d_vs_prev30_pct": null,
         "trend": "STRONG_RISING",
-        "rows": 624
+        "rows": 625
       },
       "long_project_activity_score_0_10": 10,
       "long_project_activity_label": "STRONG_POSITIVE",
