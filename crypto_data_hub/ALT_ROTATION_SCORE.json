@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "engine": "ALT_ROTATION_SCORE_v0.3",
-  "source_snapshot_generated_at_utc": "2026-12-27T11:49:55.123026+00:00",
-  "score_0_10": 5,
-  "status": "EARLY",
+  "source_snapshot_generated_at_utc": "2026-12-28T14:20:53.270876+00:00",
+  "score_0_10": 6,
+  "status": "CONFIRMED",
   "confidence": "HIGH",
   "confidence_pct": 80,
   "parts": {
@@ -12,47 +12,47 @@
     "ETF_FLOW": 1,
     "STABLECOIN_LIQUIDITY": 0,
     "ALT_RS_BREADTH": 2,
-    "BROAD_ROTATION_TREND": 0
+    "BROAD_ROTATION_TREND": 1
   },
   "flow_context": {
     "eth_btc": {
-      "change_5d_pct": -3.0604573963948223,
-      "change_20d_pct": 3.784234486404836,
+      "change_5d_pct": -0.5054916615071181,
+      "change_20d_pct": 5.308847549129347,
       "above_sma50": true,
       "sma50_rising_20d": true
     },
     "etf": {
-      "btc_5d_usdm": 20.19999999999999,
-      "eth_5d_usdm": 59.8,
-      "eth_20d_usdm": -391.3,
-      "eth_acceleration_5d_usdm": 58.099999999999994,
+      "btc_5d_usdm": 7.600000000000023,
+      "eth_5d_usdm": 16.8,
+      "eth_20d_usdm": -321.90000000000003,
+      "eth_acceleration_5d_usdm": -30.900000000000002,
       "sol_5d_usdm": -2.3000000000000007,
       "btc_trend": "INFLOW_ACCELERATING",
-      "eth_trend": "INFLOW_ACCELERATING",
+      "eth_trend": "INFLOW_POSITIVE",
       "sol_trend": "OUTFLOW_ACCELERATING"
     },
     "stablecoin": {
-      "change_7d_pct": 0.10368611311026843,
-      "change_14d_pct": -0.6361809801854745,
-      "change_30d_pct": -0.8075117800486753
+      "change_7d_pct": 0.03261225018766911,
+      "change_14d_pct": -0.7103890634559185,
+      "change_30d_pct": -0.6975897593323843
     },
     "broad_rotation": {
-      "btc_dom_20d_change_pp": 1.8945507513830577,
-      "total3_eq_20d_change_pct": -1.6636631649999845,
-      "others_btc_eq_20d_change_pct": -18.33224475977152,
-      "btc_dom_5d_change_pp": 1.545083129732582,
-      "total3_eq_5d_change_pct": -2.7127502108997836,
-      "others_btc_eq_5d_change_pct": -19.295449541821274
+      "btc_dom_20d_change_pp": 0.031372207062716484,
+      "total3_eq_20d_change_pct": 2.4143177674165184,
+      "others_btc_eq_20d_change_pct": 4.6326231817894525,
+      "btc_dom_5d_change_pp": 0.308927191981887,
+      "total3_eq_5d_change_pct": -0.31912228013488697,
+      "others_btc_eq_5d_change_pct": -0.7228440525349322
     }
   },
   "broad_rotation_history_ready": true,
   "broad_rotation_detail": {
-    "btc_dom_20d_change_pp": 1.8945507513830577,
-    "total3_eq_20d_change_pct": -1.6636631649999845,
-    "others_btc_eq_20d_change_pct": -18.33224475977152,
-    "btc_dom_5d_change_pp": 1.545083129732582,
-    "total3_eq_5d_change_pct": -2.7127502108997836,
-    "others_btc_eq_5d_change_pct": -19.295449541821274
+    "btc_dom_20d_change_pp": 0.031372207062716484,
+    "total3_eq_20d_change_pct": 2.4143177674165184,
+    "others_btc_eq_20d_change_pct": 4.6326231817894525,
+    "btc_dom_5d_change_pp": 0.308927191981887,
+    "total3_eq_5d_change_pct": -0.31912228013488697,
+    "others_btc_eq_5d_change_pct": -0.7228440525349322
   },
   "selected_alt_breadth_strong": [
     "SOL_BTC",
@@ -64,42 +64,42 @@
     "SOL": {
       "individual_rs_0_4": 2,
       "label": "WATCH",
-      "vs_btc_5d_pct": -5.642804663558254,
-      "vs_btc_20d_pct": -7.78699329087118,
-      "vs_eth_5d_pct": -2.6638739959016333,
-      "vs_eth_20d_pct": -11.149311679696194
+      "vs_btc_5d_pct": -3.533548133474951,
+      "vs_btc_20d_pct": -2.72100433073329,
+      "vs_eth_5d_pct": -3.0434408114928257,
+      "vs_eth_20d_pct": -7.6250496199917865
     },
     "LINK": {
       "individual_rs_0_4": 3,
       "label": "WATCH_STRONG",
-      "vs_btc_5d_pct": -7.216024589378367,
-      "vs_btc_20d_pct": -2.4833929122074716,
-      "vs_eth_5d_pct": -4.286761708765264,
-      "vs_eth_20d_pct": -6.039093923685812
+      "vs_btc_5d_pct": -4.685958474389951,
+      "vs_btc_20d_pct": -0.09226430105599981,
+      "vs_eth_5d_pct": -4.2017060867926,
+      "vs_eth_20d_pct": -5.128830080174951
     },
     "AAVE": {
       "individual_rs_0_4": 4,
-      "label": "WATCH_STRONG",
-      "vs_btc_5d_pct": -5.508689014069557,
-      "vs_btc_20d_pct": 4.870308260387546,
-      "vs_eth_5d_pct": -2.5255242101623665,
-      "vs_eth_20d_pct": 1.0464727897809833
+      "label": "LEADER",
+      "vs_btc_5d_pct": -0.9261124182763925,
+      "vs_btc_20d_pct": 6.752212981964711,
+      "vs_eth_5d_pct": -0.4227577620045886,
+      "vs_eth_20d_pct": 1.3706022489345049
     },
     "HBAR": {
       "individual_rs_0_4": 2,
       "label": "WATCH",
-      "vs_btc_5d_pct": -5.81845385729155,
-      "vs_btc_20d_pct": -12.365850278899405,
-      "vs_eth_5d_pct": -2.845068572454945,
-      "vs_eth_20d_pct": -15.561212013776348
+      "vs_btc_5d_pct": -2.679982741682463,
+      "vs_btc_20d_pct": -8.885285935023912,
+      "vs_eth_5d_pct": -2.185538796550923,
+      "vs_eth_20d_pct": -13.478576410715458
     },
     "ONDO": {
       "individual_rs_0_4": 0,
       "label": "WEAK_RELATIVE",
-      "vs_btc_5d_pct": -4.942734160934259,
-      "vs_btc_20d_pct": -37.20624408547158,
-      "vs_eth_5d_pct": -1.941701718395994,
-      "vs_eth_20d_pct": -39.49586252162985
+      "vs_btc_5d_pct": -6.127043175760017,
+      "vs_btc_20d_pct": -35.42952681844942,
+      "vs_eth_5d_pct": -5.650112361104065,
+      "vs_eth_20d_pct": -38.68466450416071
     }
   },
   "hard_rules": {
