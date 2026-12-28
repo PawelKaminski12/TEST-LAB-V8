@@ -4,19 +4,19 @@ Wspólny obraz: **SZEROKIE ZAINTERESOWANIE INSTYTUCJONALNE ROŚNIE**
 Ocena zainteresowania instytucjonalnego: **9.5/10**
 
 ## BTC
-- Jakość danych: **DANE WYMAGAJĄ OSTROŻNOŚCI — 70/100**.
+- Jakość danych: **DANE WYMAGAJĄ OSTROŻNOŚCI — 65/100**.
 - Trend ETF: **NAPŁYW PRZYSPIESZA**.
 - 5D cena vs ETF: CENA I ETF POTWIERDZAJĄ SIĘ — NAPŁYW WSPIERA WZROST
 - 20D cena vs ETF: ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE
 - Wniosek: **UWAGA — CENA ROŚNIE BEZ PEŁNEGO POTWIERDZENIA ETF**.
-- Dzisiaj: **DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE**; podgląd None mln USD; kompletność 0.0%.
+- Dzisiaj: **DZISIAJ — DANE WSTĘPNE**; podgląd 0.0 mln USD; kompletność 0.0%.
 
 ## ETH
-- Jakość danych: **DANE WYMAGAJĄ OSTROŻNOŚCI — 70/100**.
+- Jakość danych: **DANE WYMAGAJĄ OSTROŻNOŚCI — 65/100**.
 - Trend ETF: **NAPŁYW PRZYSPIESZA**.
 - 5D cena vs ETF: CENA I ETF POTWIERDZAJĄ SIĘ — NAPŁYW WSPIERA WZROST
 - 20D cena vs ETF: ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE
 - Wniosek: **UWAGA — CENA ROŚNIE BEZ PEŁNEGO POTWIERDZENIA ETF**.
-- Dzisiaj: **DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE**; podgląd None mln USD; kompletność 0.0%.
+- Dzisiaj: **DZISIAJ — DANE WSTĘPNE**; podgląd 0.0 mln USD; kompletność 0.0%.
 
 Dzisiejszy podgląd nie jest używany jako finalny przepływ. Filtr ETF nie nadpisuje twardych blokad silnika i nie wykonuje transakcji.
