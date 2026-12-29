@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-29T04:55:57.953382+00:00",
+  "generated_at_utc": "2026-12-29T13:56:32.651847+00:00",
   "engine": "V8_ETF_PRICE_DIVERGENCE_v1.0",
   "assets": {
     "BTC": {
       "price_change_5d_pct": 4.492849953362432,
-      "etf_closed_5d_usdm": 20.19999999999999,
-      "etf_acceleration_5d_usdm": 1132.4,
-      "etf_last_closed_date": "2026-12-24",
-      "etf_last_closed_flow_usdm": 281.7,
+      "etf_closed_5d_usdm": 155.40000000000003,
+      "etf_acceleration_5d_usdm": 1057.8,
+      "etf_last_closed_date": "2026-12-28",
+      "etf_last_closed_flow_usdm": 147.8,
       "streak_direction_pl": null,
       "streak_days": null,
       "status_pl": "CENA I ETF POTWIERDZAJĄ WZROST",
@@ -19,16 +19,16 @@
     },
     "ETH": {
       "price_change_5d_pct": 2.530983786767438,
-      "etf_closed_5d_usdm": 59.8,
-      "etf_acceleration_5d_usdm": 58.099999999999994,
-      "etf_last_closed_date": "2026-12-24",
-      "etf_last_closed_flow_usdm": 36.4,
+      "etf_closed_5d_usdm": 7.100000000000001,
+      "etf_acceleration_5d_usdm": -40.6,
+      "etf_last_closed_date": "2026-12-28",
+      "etf_last_closed_flow_usdm": -9.7,
       "streak_direction_pl": null,
       "streak_days": null,
-      "status_pl": "CENA I ETF POTWIERDZAJĄ WZROST",
-      "quality_pl": "MOCNE POTWIERDZENIE",
-      "meaning_pl": "Cena rośnie, a kapitał ETF napływa i przyspiesza. Ruch ma wsparcie ze strony rynku tradycyjnego.",
-      "score_adjustment": 0.4,
+      "status_pl": "CENA ROŚNIE, ETF NADAL NAPŁYWA",
+      "quality_pl": "POTWIERDZENIE",
+      "meaning_pl": "Cena rośnie razem z dodatnimi przepływami ETF, ale tempo napływu nie przyspiesza.",
+      "score_adjustment": 0.2,
       "risk_flag": null,
       "today_data_policy_pl": "Dzisiejsze niepełne dane ETF nie wpływają na ocenę rozbieżności. Używamy tylko zakończonych dni."
     }
