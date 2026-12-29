@@ -1,43 +1,43 @@
 {
-  "generated_at_utc": "2026-12-29T04:54:34.081398+00:00",
+  "generated_at_utc": "2026-12-29T13:54:38.280923+00:00",
   "engine": "V8_ETF_HISTORY_v1.0",
   "BTC": {
-    "last_date": "2026-12-24",
-    "last_flow_usdm": 281.7,
-    "previous_flow_usdm": 19.8,
-    "change_vs_previous_usdm": 261.9,
-    "sum_5d_usdm": 20.19999999999999,
-    "previous_5d_usdm": -1112.2,
-    "acceleration_5d_usdm": 1132.4,
-    "sum_20d_usdm": -2511.5000000000005,
-    "sum_30d_usdm": -6025.099999999999,
-    "positive_days_20": 7,
-    "negative_days_20": 13,
+    "last_date": "2026-12-28",
+    "last_flow_usdm": 147.8,
+    "previous_flow_usdm": 281.7,
+    "change_vs_previous_usdm": -133.89999999999998,
+    "sum_5d_usdm": 155.40000000000003,
+    "previous_5d_usdm": -902.4,
+    "acceleration_5d_usdm": 1057.8,
+    "sum_20d_usdm": -1974.7000000000005,
+    "sum_30d_usdm": -5593.2,
+    "positive_days_20": 8,
+    "negative_days_20": 12,
     "streak": {
       "direction": "NAPŁYW",
-      "days": 2
+      "days": 3
     }
   },
   "ETH": {
-    "last_date": "2026-12-24",
-    "last_flow_usdm": 36.4,
-    "previous_flow_usdm": -13.7,
-    "change_vs_previous_usdm": 50.099999999999994,
-    "sum_5d_usdm": 59.8,
-    "previous_5d_usdm": 1.7000000000000028,
-    "acceleration_5d_usdm": 58.099999999999994,
-    "sum_20d_usdm": -391.3,
-    "sum_30d_usdm": -982.8000000000002,
+    "last_date": "2026-12-28",
+    "last_flow_usdm": -9.7,
+    "previous_flow_usdm": 36.4,
+    "change_vs_previous_usdm": -46.099999999999994,
+    "sum_5d_usdm": 7.100000000000001,
+    "previous_5d_usdm": 47.7,
+    "acceleration_5d_usdm": -40.6,
+    "sum_20d_usdm": -331.6,
+    "sum_30d_usdm": -922.0000000000001,
     "positive_days_20": 7,
     "negative_days_20": 13,
     "streak": {
-      "direction": "NAPŁYW",
+      "direction": "ODPŁYW",
       "days": 1
     }
   },
   "global_institutional_interest": {
-    "score_0_10": 9.5,
-    "label_pl": "SZEROKIE ZAINTERESOWANIE INSTYTUCJONALNE ROŚNIE"
+    "score_0_10": 8.0,
+    "label_pl": "KAPITAŁ NAPŁYWA DO BTC I ETH, ALE TEMPO JEST NIERÓWNE"
   },
   "rules": {
     "closed_days_only": true,
