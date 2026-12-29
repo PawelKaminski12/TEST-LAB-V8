@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T14:24:32.650133+00:00",
+  "generated_at_utc": "2026-12-29T13:36:00.737997+00:00",
   "engine": "ONCHAIN_ACTIVITY_v0.6",
   "assets": [
     {
@@ -38,28 +38,28 @@
         }
       },
       "chain_tvl": {
-        "latest_usd": 33062153458.0,
-        "change_7d_pct": 0.9862730903297923,
-        "change_30d_pct": -9.068059847786525,
+        "latest_usd": 32992562517.0,
+        "change_7d_pct": 3.163137898426438,
+        "change_30d_pct": -8.435355868270245,
         "trend": "FALLING"
       },
       "dex_volume": {
-        "latest_daily_usd": 923640545.01,
-        "change_7d_vs_prev7_pct": -15.854907164065535,
-        "change_30d_vs_prev30_pct": -14.483749725776319,
+        "latest_daily_usd": 939537150.5399998,
+        "change_7d_vs_prev7_pct": -15.564819673942454,
+        "change_30d_vs_prev30_pct": -8.854253652614453,
         "trend": "STRONG_FALLING"
       },
       "stablecoin_liquidity": {
-        "latest_usd": 130891508187.54,
-        "change_7d_pct": 0.2564797888331194,
-        "change_30d_pct": 1.7006814869526377,
+        "latest_usd": 131149014864.66,
+        "change_7d_pct": 0.6398015429896375,
+        "change_30d_pct": 2.234869605356926,
         "trend": "FLAT"
       },
       "chain_fees": {
-        "latest_daily_usd": 6717454.049999998,
-        "change_7d_vs_prev7_pct": -26.86469833745044,
-        "change_30d_vs_prev30_pct": 1.0053518014238705,
-        "trend": "STRONG_FALLING"
+        "latest_daily_usd": 8561604.859999998,
+        "change_7d_vs_prev7_pct": -20.559055839622996,
+        "change_30d_vs_prev30_pct": 8.920576547135672,
+        "trend": "FALLING"
       },
       "protocol_tvl": {
         "latest_usd": null,
@@ -76,10 +76,10 @@
         "change_30d_vs_prev30_pct": null,
         "trend": "NO_DATA"
       },
-      "long_onchain_score_0_10": 2,
-      "long_onchain_label": "NEGATIVE",
-      "tactical_onchain_score_0_10": 2,
-      "tactical_onchain_label": "NEGATIVE",
+      "long_onchain_score_0_10": 5,
+      "long_onchain_label": "NEUTRAL",
+      "tactical_onchain_score_0_10": 4,
+      "tactical_onchain_label": "NEUTRAL",
       "role": "context only; never standalone trade signal"
     },
     {
@@ -118,27 +118,27 @@
         }
       },
       "chain_tvl": {
-        "latest_usd": 4018297554.0,
-        "change_7d_pct": -0.12875385626850422,
-        "change_30d_pct": -13.785269076659768,
+        "latest_usd": 4064496954.0,
+        "change_7d_pct": 2.825376957450332,
+        "change_30d_pct": -11.53119220435328,
         "trend": "FALLING"
       },
       "dex_volume": {
-        "latest_daily_usd": 933393140.4100001,
-        "change_7d_vs_prev7_pct": 14.519642594156501,
-        "change_30d_vs_prev30_pct": -19.146693193957386,
+        "latest_daily_usd": 1173013254.26,
+        "change_7d_vs_prev7_pct": 8.83956974242357,
+        "change_30d_vs_prev30_pct": -15.840444232787954,
         "trend": "FALLING"
       },
       "stablecoin_liquidity": {
-        "latest_usd": 12625085935.64,
-        "change_7d_pct": -0.9736345622254561,
-        "change_30d_pct": -5.108068612137828,
-        "trend": "FALLING"
+        "latest_usd": 12699394674.41,
+        "change_7d_pct": -0.25531069293902586,
+        "change_30d_pct": -3.2315087725338976,
+        "trend": "FLAT"
       },
       "chain_fees": {
-        "latest_daily_usd": 4901459.019999999,
-        "change_7d_vs_prev7_pct": -5.37965550833821,
-        "change_30d_vs_prev30_pct": -27.50224124415771,
+        "latest_daily_usd": 6120679.710000001,
+        "change_7d_vs_prev7_pct": -4.661976692010638,
+        "change_30d_vs_prev30_pct": -25.68347950824026,
         "trend": "STRONG_FALLING"
       },
       "protocol_tvl": {
@@ -158,8 +158,8 @@
       },
       "long_onchain_score_0_10": 0,
       "long_onchain_label": "STRONG_NEGATIVE",
-      "tactical_onchain_score_0_10": 5,
-      "tactical_onchain_label": "NEUTRAL",
+      "tactical_onchain_score_0_10": 6,
+      "tactical_onchain_label": "POSITIVE",
       "role": "context only; never standalone trade signal"
     },
     {
@@ -309,12 +309,12 @@
         "quality": "NO_DATA"
       },
       "protocol_fees": {
-        "fees_24h_usd": 247049.0,
-        "fees_7d_usd": 1938843.0,
-        "fees_30d_usd": 9081569.0,
-        "change_7d_vs_prev7_pct": -7.2104053027023385,
-        "change_30d_vs_prev30_pct": 17.388239056801535,
-        "trend": "RISING"
+        "fees_24h_usd": 377455.0,
+        "fees_7d_usd": 1964172.0,
+        "fees_30d_usd": 9219380.0,
+        "change_7d_vs_prev7_pct": 3.7151953391590498,
+        "change_30d_vs_prev30_pct": 21.66633173886876,
+        "trend": "STRONG_RISING"
       },
       "long_onchain_score_0_10": null,
       "long_onchain_label": "INSUFFICIENT_QUALITY",
