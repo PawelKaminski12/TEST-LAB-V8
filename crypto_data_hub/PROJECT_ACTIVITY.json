@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T13:50:48.547852+00:00",
+  "generated_at_utc": "2026-12-30T13:03:08.825182+00:00",
   "engine": "PROJECT_ACTIVITY_v0.1",
   "assets": [
     {
@@ -13,11 +13,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 132469193550.02,
-        "change_7d_pct": 0.6273123465512453,
-        "change_30d_pct": 2.6033033439856856,
+        "latest_usd": 132291365392.09,
+        "change_7d_pct": 0.5310684697891865,
+        "change_30d_pct": 2.58032098369696,
         "trend": "FLAT",
-        "rows": 3318
+        "rows": 3319
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -55,11 +55,11 @@
       "quality_status": "TRUSTED",
       "independent_layers_ready": 1,
       "stablecoin_supply": {
-        "latest_usd": 12805522164.16,
-        "change_7d_pct": -0.23771879601002244,
-        "change_30d_pct": -3.0445554519036855,
+        "latest_usd": 12905845199.199999,
+        "change_7d_pct": 0.21313927297577084,
+        "change_30d_pct": 0.16253608488767668,
         "trend": "FLAT",
-        "rows": 1694
+        "rows": 1695
       },
       "protocol_fees": {
         "latest_daily_usd": null,
@@ -79,8 +79,8 @@
         "trend": "NO_DATA",
         "rows": 0
       },
-      "long_project_activity_score_0_10": 0,
-      "long_project_activity_label": "STRONG_NEGATIVE",
+      "long_project_activity_score_0_10": 5,
+      "long_project_activity_label": "NEUTRAL",
       "tactical_project_activity_score_0_10": 5,
       "tactical_project_activity_label": "NEUTRAL",
       "trusted": true,
@@ -104,13 +104,13 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 0.0,
-        "sum_7d_usd": 1130891.0,
-        "sum_30d_usd": 4580810.0,
-        "change_7d_vs_prev7_pct": -2.328367232370343,
-        "change_30d_vs_prev30_pct": -0.49161051483009865,
+        "latest_daily_usd": 2.21,
+        "sum_7d_usd": 1128323.21,
+        "sum_30d_usd": 4578517.21,
+        "change_7d_vs_prev7_pct": -2.511745352058159,
+        "change_30d_vs_prev30_pct": -0.42541231357972054,
         "trend": "FLAT",
-        "rows": 1114
+        "rows": 1115
       },
       "protocol_revenue": {
         "latest_daily_usd": 0.0,
@@ -119,7 +119,7 @@
         "change_7d_vs_prev7_pct": -1.9871006097139432,
         "change_30d_vs_prev30_pct": 4.1155168222848815,
         "trend": "FLAT",
-        "rows": 852
+        "rows": 853
       },
       "long_project_activity_score_0_10": 8,
       "long_project_activity_label": "STRONG_POSITIVE",
@@ -146,27 +146,27 @@
         "rows": 0
       },
       "protocol_fees": {
-        "latest_daily_usd": 368180.0,
-        "sum_7d_usd": 2050075.0,
-        "sum_30d_usd": 9347926.0,
-        "change_7d_vs_prev7_pct": 3.7151953391590498,
-        "change_30d_vs_prev30_pct": 21.66633173886876,
-        "trend": "RISING",
-        "rows": 628
+        "latest_daily_usd": 278400.0,
+        "sum_7d_usd": 1718783.0,
+        "sum_30d_usd": 9211583.0,
+        "change_7d_vs_prev7_pct": -22.689999032940733,
+        "change_30d_vs_prev30_pct": 18.319826083047275,
+        "trend": "FLAT",
+        "rows": 629
       },
       "protocol_revenue": {
         "latest_daily_usd": 0.0,
-        "sum_7d_usd": 23951.0,
-        "sum_30d_usd": 88124.0,
-        "change_7d_vs_prev7_pct": -32.21542989754911,
+        "sum_7d_usd": 26679.0,
+        "sum_30d_usd": 96933.0,
+        "change_7d_vs_prev7_pct": -31.608090440667535,
         "change_30d_vs_prev30_pct": null,
         "trend": "STRONG_FALLING",
-        "rows": 628
+        "rows": 629
       },
       "long_project_activity_score_0_10": 10,
       "long_project_activity_label": "STRONG_POSITIVE",
-      "tactical_project_activity_score_0_10": 5,
-      "tactical_project_activity_label": "NEUTRAL",
+      "tactical_project_activity_score_0_10": 0,
+      "tactical_project_activity_label": "STRONG_NEGATIVE",
       "trusted": true,
       "role": "project/liquidity context only; never standalone buy/sell signal"
     }
