@@ -1,6 +1,6 @@
 # V8 — ETF BTC / ETH
 
-Czas odczytu: 2026-12-29T18:52:10.481735+00:00
+Czas odczytu: 2026-12-30T00:41:51.897587+00:00
 
 ## WSPÓLNY OBRAZ: KAPITAŁ NAPŁYWA DO BTC I ETH, ALE TEMPO NIE JEST JEDNOLITE
 Ocena zainteresowania instytucjonalnego: **8.0/10**
@@ -11,7 +11,7 @@ Ocena zainteresowania instytucjonalnego: **8.0/10**
 - 20 zakończonych dni: -1 974.7 mln USD.
 - 30 zakończonych dni: -5 593.2 mln USD.
 - Trend: **NAPŁYW PRZYSPIESZA**.
-- Dzisiaj: **DZISIAJ — DANE WSTĘPNE** — podgląd 0.0 mln USD; kompletność funduszy 0.0%.
+- Dzisiaj: **DZISIAJ — DANE WSTĘPNE** — podgląd -12.1 mln USD; kompletność funduszy 58.3%.
 - Dzisiejszy wiersz jest tylko podglądem. Do oceny trendu używamy wyłącznie zakończonych dni.
 
 ## ETH
@@ -20,7 +20,7 @@ Ocena zainteresowania instytucjonalnego: **8.0/10**
 - 20 zakończonych dni: -331.6 mln USD.
 - 30 zakończonych dni: -922.0 mln USD.
 - Trend: **NAPŁYW KAPITAŁU, ALE TEMPO SŁABNIE**.
-- Dzisiaj: **DZISIAJ — DANE WSTĘPNE** — podgląd 0.0 mln USD; kompletność funduszy 0.0%.
+- Dzisiaj: **DZISIAJ — DANE WSTĘPNE** — podgląd 7.2 mln USD; kompletność funduszy 54.5%.
 - Dzisiejszy wiersz jest tylko podglądem. Do oceny trendu używamy wyłącznie zakończonych dni.
 
 Dzisiejszy odczyt nie jest traktowany jako wynik końcowy. Do oceny trendu wchodzą wyłącznie zakończone dni ETF.
