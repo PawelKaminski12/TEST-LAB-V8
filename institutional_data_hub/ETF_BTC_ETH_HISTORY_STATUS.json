@@ -1,43 +1,43 @@
 {
-  "generated_at_utc": "2026-12-30T02:10:35.807607+00:00",
+  "generated_at_utc": "2026-12-30T09:49:22.759055+00:00",
   "engine": "V8_ETF_HISTORY_v1.0",
   "BTC": {
-    "last_date": "2026-12-28",
-    "last_flow_usdm": 147.8,
-    "previous_flow_usdm": 281.7,
-    "change_vs_previous_usdm": -133.89999999999998,
-    "sum_5d_usdm": 155.40000000000003,
-    "previous_5d_usdm": -902.4,
-    "acceleration_5d_usdm": 1057.8,
-    "sum_20d_usdm": -1974.7000000000005,
-    "sum_30d_usdm": -5593.2,
+    "last_date": "2026-12-29",
+    "last_flow_usdm": -12.7,
+    "previous_flow_usdm": 147.8,
+    "change_vs_previous_usdm": -160.5,
+    "sum_5d_usdm": 359.3,
+    "previous_5d_usdm": -825.8000000000001,
+    "acceleration_5d_usdm": 1185.1000000000001,
+    "sum_20d_usdm": -1563.9000000000003,
+    "sum_30d_usdm": -5420.500000000001,
     "positive_days_20": 8,
     "negative_days_20": 12,
-    "streak": {
-      "direction": "NAPŁYW",
-      "days": 3
-    }
-  },
-  "ETH": {
-    "last_date": "2026-12-28",
-    "last_flow_usdm": -9.7,
-    "previous_flow_usdm": 36.4,
-    "change_vs_previous_usdm": -46.099999999999994,
-    "sum_5d_usdm": 7.100000000000001,
-    "previous_5d_usdm": 47.7,
-    "acceleration_5d_usdm": -40.6,
-    "sum_20d_usdm": -331.6,
-    "sum_30d_usdm": -922.0000000000001,
-    "positive_days_20": 7,
-    "negative_days_20": 13,
     "streak": {
       "direction": "ODPŁYW",
       "days": 1
     }
   },
+  "ETH": {
+    "last_date": "2026-12-29",
+    "last_flow_usdm": -20.0,
+    "previous_flow_usdm": -9.7,
+    "change_vs_previous_usdm": -10.3,
+    "sum_5d_usdm": -39.5,
+    "previous_5d_usdm": 120.80000000000001,
+    "acceleration_5d_usdm": -160.3,
+    "sum_20d_usdm": -220.89999999999995,
+    "sum_30d_usdm": -944.3000000000001,
+    "positive_days_20": 7,
+    "negative_days_20": 13,
+    "streak": {
+      "direction": "ODPŁYW",
+      "days": 2
+    }
+  },
   "global_institutional_interest": {
-    "score_0_10": 8.0,
-    "label_pl": "KAPITAŁ NAPŁYWA DO BTC I ETH, ALE TEMPO JEST NIERÓWNE"
+    "score_0_10": 5.0,
+    "label_pl": "PRZEPŁYWY BTC I ETH SĄ ROZBIEŻNE"
   },
   "rules": {
     "closed_days_only": true,
