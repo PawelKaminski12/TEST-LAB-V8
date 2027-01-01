@@ -1,39 +1,36 @@
 {
-  "generated_at_utc": "2027-01-01T03:10:27.705108+00:00",
+  "generated_at_utc": "2027-01-01T11:46:16.298501+00:00",
   "engine": "V8_ETF_BTC_ETH_CONFIRMATION_v1.0",
   "assets": {
     "BTC": {
       "asset": "BTC",
       "quality": {
-        "score_0_100": 87,
-        "label_pl": "DANE DOBRE, ALE DZISIEJSZY ODCZYT JESZCZE NIEPEŁNY",
-        "reasons_pl": [
-          "OSTATNI ZAMKNIĘTY DZIEŃ MA KILKA DNI",
-          "DZISIAJ DANE SĄ CZĘŚCIOWE"
-        ]
+        "score_0_100": 100,
+        "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
+        "reasons_pl": []
       },
-      "last_closed_date": "2026-12-30",
-      "last_closed_flow_usdm": 53.2,
-      "closed_5d_usdm": 489.8,
-      "closed_20d_usdm": -1196.3000000000002,
-      "closed_30d_usdm": -5375.2,
+      "last_closed_date": "2026-12-31",
+      "last_closed_flow_usdm": 0.0,
+      "closed_5d_usdm": 470.0,
+      "closed_20d_usdm": -1386.5000000000002,
+      "closed_30d_usdm": -5135.3,
       "flow_trend_pl": "NAPŁYW PRZYSPIESZA",
-      "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
-      "today_preview_usdm": 0.0,
-      "today_completeness_pct": 25.0,
+      "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
+      "today_preview_usdm": null,
+      "today_completeness_pct": 0.0,
       "price_ret5_pct": 4.492849953362432,
       "price_ret20_pct": 4.016771281300402,
       "price_vs_etf_5d": {
         "horizon": "5D",
         "price_change_pct": 4.492849953362432,
-        "etf_flow_usdm": 489.8,
+        "etf_flow_usdm": 470.0,
         "label_pl": "CENA I ETF POTWIERDZAJĄ SIĘ — NAPŁYW WSPIERA WZROST",
         "confirmation_adjustment": 0.5
       },
       "price_vs_etf_20d": {
         "horizon": "20D",
         "price_change_pct": 4.016771281300402,
-        "etf_flow_usdm": -1196.3000000000002,
+        "etf_flow_usdm": -1386.5000000000002,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
@@ -44,35 +41,32 @@
     "ETH": {
       "asset": "ETH",
       "quality": {
-        "score_0_100": 87,
-        "label_pl": "DANE DOBRE, ALE DZISIEJSZY ODCZYT JESZCZE NIEPEŁNY",
-        "reasons_pl": [
-          "OSTATNI ZAMKNIĘTY DZIEŃ MA KILKA DNI",
-          "DZISIAJ DANE SĄ CZĘŚCIOWE"
-        ]
+        "score_0_100": 100,
+        "label_pl": "ŹRÓDŁO ŚWIEŻE — DANE ZAMKNIĘTE WIARYGODNE",
+        "reasons_pl": []
       },
-      "last_closed_date": "2026-12-30",
-      "last_closed_flow_usdm": 21.9,
-      "closed_5d_usdm": 14.899999999999999,
-      "closed_20d_usdm": -198.49999999999994,
-      "closed_30d_usdm": -914.0000000000001,
+      "last_closed_date": "2026-12-31",
+      "last_closed_flow_usdm": -15.1,
+      "closed_5d_usdm": 13.499999999999998,
+      "closed_20d_usdm": -205.39999999999998,
+      "closed_30d_usdm": -900.0000000000002,
       "flow_trend_pl": "NAPŁYW KAPITAŁU, ALE TEMPO SŁABNIE",
-      "today_status_pl": "DZISIAJ — DANE WSTĘPNE",
-      "today_preview_usdm": -15.1,
-      "today_completeness_pct": 27.3,
+      "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
+      "today_preview_usdm": null,
+      "today_completeness_pct": 0.0,
       "price_ret5_pct": 2.530983786767438,
       "price_ret20_pct": 6.755095200914485,
       "price_vs_etf_5d": {
         "horizon": "5D",
         "price_change_pct": 2.530983786767438,
-        "etf_flow_usdm": 14.899999999999999,
+        "etf_flow_usdm": 13.499999999999998,
         "label_pl": "CENA I ETF POTWIERDZAJĄ SIĘ — NAPŁYW WSPIERA WZROST",
         "confirmation_adjustment": 0.5
       },
       "price_vs_etf_20d": {
         "horizon": "20D",
         "price_change_pct": 6.755095200914485,
-        "etf_flow_usdm": -198.49999999999994,
+        "etf_flow_usdm": -205.39999999999998,
         "label_pl": "ROZBIEŻNOŚĆ: CENA ROŚNIE MIMO ODPŁYWU ETF — RUCH MA SŁABSZE POTWIERDZENIE",
         "confirmation_adjustment": -0.5
       },
@@ -84,10 +78,10 @@
   "global_institutional_interest": {
     "score_0_10": 8.0,
     "label_pl": "KAPITAŁ NAPŁYWA DO BTC I ETH, ALE TEMPO NIE JEST JEDNOLITE",
-    "btc_closed_5d_usdm": 489.8,
-    "eth_closed_5d_usdm": 14.899999999999999,
-    "btc_acceleration_5d_usdm": 1142.1,
-    "eth_acceleration_5d_usdm": -59.40000000000001,
+    "btc_closed_5d_usdm": 470.0,
+    "eth_closed_5d_usdm": 13.499999999999998,
+    "btc_acceleration_5d_usdm": 820.9,
+    "eth_acceleration_5d_usdm": -59.10000000000001,
     "role": "kontekst instytucjonalny, nie samodzielny sygnał kupna lub sprzedaży"
   },
   "rules": {
