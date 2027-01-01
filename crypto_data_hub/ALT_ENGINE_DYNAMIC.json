@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "engine": "ALT_ENGINE_DYNAMIC_v0.1",
   "universe_source": "config/alt_universe.csv",
   "universe_count": 13,
@@ -19,9 +19,9 @@
       "global_confidence": "HIGH",
       "relative_strength_0_4": 4,
       "context_label": "WATCH",
-      "vs_btc_20d_pct": 3.346573111273732,
+      "vs_btc_20d_pct": 4.936931819689527,
       "vs_eth_20d_pct": null,
-      "own_trend_0_3": 0,
+      "own_trend_0_3": 1,
       "missing_layers": [
         "STREFY",
         "BREAKOUT_RETEST",
@@ -38,8 +38,8 @@
       "global_confidence": "HIGH",
       "relative_strength_0_4": 1,
       "context_label": "WEAK_RELATIVE",
-      "vs_btc_20d_pct": -2.259553937103176,
-      "vs_eth_20d_pct": -5.424589204656827,
+      "vs_btc_20d_pct": -0.7867782047418448,
+      "vs_eth_20d_pct": -5.454428603140693,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
@@ -58,8 +58,8 @@
       "global_confidence": "HIGH",
       "relative_strength_0_4": 2,
       "context_label": "WATCH",
-      "vs_btc_20d_pct": -0.15795671916708498,
-      "vs_eth_20d_pct": -3.3910459969170526,
+      "vs_btc_20d_pct": -2.5727813711564407,
+      "vs_eth_20d_pct": -7.156406291494899,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
@@ -78,8 +78,8 @@
       "global_confidence": "HIGH",
       "relative_strength_0_4": 0,
       "context_label": "WEAK_RELATIVE",
-      "vs_btc_20d_pct": -37.02917775284757,
-      "vs_eth_20d_pct": -39.06830158814125,
+      "vs_btc_20d_pct": -41.13729034851127,
+      "vs_eth_20d_pct": -43.90658404933067,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
@@ -230,8 +230,8 @@
       "global_confidence": "HIGH",
       "relative_strength_0_4": 1,
       "context_label": "WEAK_RELATIVE",
-      "vs_btc_20d_pct": -9.173612491714822,
-      "vs_eth_20d_pct": -12.114756422071205,
+      "vs_btc_20d_pct": -12.15482461905747,
+      "vs_eth_20d_pct": -16.287646439020463,
       "own_trend_0_3": null,
       "missing_layers": [
         "GENERIC_PRICE_REGIME",
