@@ -2,14 +2,14 @@
 
 ## BTC
 - Cena 5 dni: 4.49%
-- ETF 5 zakończonych dni: 470.0 mln USD
+- ETF 5 zakończonych dni: 437.6 mln USD
 - Ocena: **CENA I ETF POTWIERDZAJĄ WZROST**
 - Jakość potwierdzenia: **MOCNE POTWIERDZENIE**
 - Znaczenie: Cena rośnie, a kapitał ETF napływa i przyspiesza. Ruch ma wsparcie ze strony rynku tradycyjnego.
 
 ## ETH
 - Cena 5 dni: 2.53%
-- ETF 5 zakończonych dni: 13.5 mln USD
+- ETF 5 zakończonych dni: 9.2 mln USD
 - Ocena: **CENA ROŚNIE, ETF NADAL NAPŁYWA**
 - Jakość potwierdzenia: **POTWIERDZENIE**
 - Znaczenie: Cena rośnie razem z dodatnimi przepływami ETF, ale tempo napływu nie przyspiesza.
