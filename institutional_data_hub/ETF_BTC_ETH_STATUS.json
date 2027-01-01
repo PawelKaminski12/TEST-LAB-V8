@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T08:25:19.270892+00:00",
-  "generated_at_new_york": "2027-01-01T03:25:19.270892-05:00",
+  "generated_at_utc": "2027-01-01T17:28:31.312154+00:00",
+  "generated_at_new_york": "2027-01-01T12:28:31.312154-05:00",
   "engine": "V8_ETF_BTC_ETH_MONITOR_v1.0",
   "assets": {
     "BTC": {
@@ -10,16 +10,16 @@
       "transport": "haturatu/crypto-etf-flow mirror",
       "last_source_date": "2026-12-31",
       "last_closed_date": "2026-12-31",
-      "last_closed_flow_usdm": 0.0,
-      "closed_5d_usdm": 470.0,
-      "closed_20d_usdm": -1386.5000000000002,
-      "closed_30d_usdm": -5135.3,
+      "last_closed_flow_usdm": -32.4,
+      "closed_5d_usdm": 437.6,
+      "closed_20d_usdm": -1418.9000000000003,
+      "closed_30d_usdm": -5167.7,
       "closed_trend": {
         "label_pl": "NAPŁYW PRZYSPIESZA",
         "score_adjustment": 1.0,
-        "closed_5d_usdm": 470.0,
+        "closed_5d_usdm": 437.6,
         "previous_5d_usdm": -350.9,
-        "acceleration_5d_usdm": 820.9
+        "acceleration_5d_usdm": 788.5
       },
       "today_date": "2027-01-01",
       "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
@@ -41,16 +41,16 @@
       "transport": "haturatu/crypto-etf-flow mirror",
       "last_source_date": "2026-12-31",
       "last_closed_date": "2026-12-31",
-      "last_closed_flow_usdm": -15.1,
-      "closed_5d_usdm": 13.499999999999998,
-      "closed_20d_usdm": -205.39999999999998,
-      "closed_30d_usdm": -900.0000000000002,
+      "last_closed_flow_usdm": -19.4,
+      "closed_5d_usdm": 9.2,
+      "closed_20d_usdm": -209.7,
+      "closed_30d_usdm": -904.3000000000002,
       "closed_trend": {
         "label_pl": "NAPŁYW KAPITAŁU, ALE TEMPO SŁABNIE",
         "score_adjustment": 0.5,
-        "closed_5d_usdm": 13.499999999999998,
+        "closed_5d_usdm": 9.2,
         "previous_5d_usdm": 72.60000000000001,
-        "acceleration_5d_usdm": -59.10000000000001
+        "acceleration_5d_usdm": -63.400000000000006
       },
       "today_date": "2027-01-01",
       "today_status_pl": "DZISIAJ BRAK JESZCZE WIERSZA W ŹRÓDLE",
@@ -69,10 +69,10 @@
   "global_institutional_interest": {
     "score_0_10": 8.0,
     "label_pl": "KAPITAŁ NAPŁYWA DO BTC I ETH, ALE TEMPO NIE JEST JEDNOLITE",
-    "btc_closed_5d_usdm": 470.0,
-    "eth_closed_5d_usdm": 13.499999999999998,
-    "btc_acceleration_5d_usdm": 820.9,
-    "eth_acceleration_5d_usdm": -59.10000000000001,
+    "btc_closed_5d_usdm": 437.6,
+    "eth_closed_5d_usdm": 9.2,
+    "btc_acceleration_5d_usdm": 788.5,
+    "eth_acceleration_5d_usdm": -63.400000000000006,
     "role": "kontekst instytucjonalny, nie samodzielny sygnał kupna lub sprzedaży"
   },
   "safety": {
